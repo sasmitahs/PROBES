@@ -1,10 +1,11 @@
 # Latest status: 28 November 2026
 
-This branch is a locally prepared candidate for
-https://github.com/sasmitahs/PROBES. It was not pushed: HTTPS Git write
-authentication was unavailable. The existing GitHub Pages website was
-not changed. Original research files and the previously sealed candidate
-ZIP remain unchanged.
+This candidate was published on 28 November 2026 to
+https://github.com/sasmitahs/PROBES/tree/artifact-2027-2-validation.
+The artifact payload commit is `86f1c5b5fcd14986e8e58c2d124e5b60def21c02`.
+The remote branch was verified against the local commit. The repository's
+`main` branch and GitHub Pages website were not changed. Original research
+files and the previously sealed candidate ZIP remain unchanged.
 
 ## Latest validation
 
