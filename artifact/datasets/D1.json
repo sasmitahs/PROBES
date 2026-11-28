@@ -1,0 +1,204 @@
+{
+  "external_loader_sha256": "290459a0924370d096de53ba35b5cab62a92dbca7958c6957114dc982d459a50",
+  "features": 8,
+  "id": "D1",
+  "loader_kwargs": {},
+  "name": "California",
+  "preprocessing": [
+    {
+      "matches_published_rounding": true,
+      "n_test": 4128,
+      "n_train": 16512,
+      "ols_rmse": 0.8420901241414454,
+      "p": 1,
+      "published_ols": 0.842,
+      "selected_indices": [
+        0
+      ],
+      "selected_names": [
+        "MedInc"
+      ],
+      "x_max": [
+        15.0001
+      ],
+      "x_min": [
+        0.4999
+      ],
+      "y_min": 0.14999,
+      "y_scale": 4.85002
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 4128,
+      "n_train": 16512,
+      "ols_rmse": 0.8379469236806115,
+      "p": 2,
+      "published_ols": 0.838,
+      "selected_indices": [
+        0,
+        2
+      ],
+      "selected_names": [
+        "MedInc",
+        "AveRooms"
+      ],
+      "x_max": [
+        15.0001,
+        141.9090909090909
+      ],
+      "x_min": [
+        0.4999,
+        0.8888888888888888
+      ],
+      "y_min": 0.14999,
+      "y_scale": 4.85002
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 4128,
+      "n_train": 16512,
+      "ols_rmse": 0.833179645111863,
+      "p": 3,
+      "published_ols": 0.833,
+      "selected_indices": [
+        0,
+        2,
+        6
+      ],
+      "selected_names": [
+        "MedInc",
+        "AveRooms",
+        "Latitude"
+      ],
+      "x_max": [
+        15.0001,
+        141.9090909090909,
+        41.95
+      ],
+      "x_min": [
+        0.4999,
+        0.8888888888888888,
+        32.55
+      ],
+      "y_min": 0.14999,
+      "y_scale": 4.85002
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 4128,
+      "n_train": 16512,
+      "ols_rmse": 0.8059451277212133,
+      "p": 4,
+      "published_ols": 0.806,
+      "selected_indices": [
+        0,
+        2,
+        6,
+        1
+      ],
+      "selected_names": [
+        "MedInc",
+        "AveRooms",
+        "Latitude",
+        "HouseAge"
+      ],
+      "x_max": [
+        15.0001,
+        141.9090909090909,
+        41.95,
+        52.0
+      ],
+      "x_min": [
+        0.4999,
+        0.8888888888888888,
+        32.55,
+        1.0
+      ],
+      "y_min": 0.14999,
+      "y_scale": 4.85002
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 4128,
+      "n_train": 16512,
+      "ols_rmse": 0.7989095969855362,
+      "p": 5,
+      "published_ols": 0.799,
+      "selected_indices": [
+        0,
+        2,
+        6,
+        1,
+        3
+      ],
+      "selected_names": [
+        "MedInc",
+        "AveRooms",
+        "Latitude",
+        "HouseAge",
+        "AveBedrms"
+      ],
+      "x_max": [
+        15.0001,
+        141.9090909090909,
+        41.95,
+        52.0,
+        25.636363636363637
+      ],
+      "x_min": [
+        0.4999,
+        0.8888888888888888,
+        32.55,
+        1.0,
+        0.3333333333333333
+      ],
+      "y_min": 0.14999,
+      "y_scale": 4.85002
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 4128,
+      "n_train": 16512,
+      "ols_rmse": 0.7463001660559124,
+      "p": 6,
+      "published_ols": 0.746,
+      "selected_indices": [
+        0,
+        2,
+        6,
+        1,
+        3,
+        7
+      ],
+      "selected_names": [
+        "MedInc",
+        "AveRooms",
+        "Latitude",
+        "HouseAge",
+        "AveBedrms",
+        "Longitude"
+      ],
+      "x_max": [
+        15.0001,
+        141.9090909090909,
+        41.95,
+        52.0,
+        25.636363636363637,
+        -114.31
+      ],
+      "x_min": [
+        0.4999,
+        0.8888888888888888,
+        32.55,
+        1.0,
+        0.3333333333333333,
+        -124.35
+      ],
+      "y_min": 0.14999,
+      "y_scale": 4.85002
+    }
+  ],
+  "rows": 20640,
+  "snapshot_sha256": "9b5d8d7be4ce287c1b10205b99d22c6f4cf616dfd149fc9c9f38a310f2af2c9a",
+  "source_sha256": null
+}

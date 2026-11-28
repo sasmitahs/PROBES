@@ -1,0 +1,75 @@
+{
+  "noise": [],
+  "prediction_sha256": "3c095019389c034570dadf5af6aea11d070e0886603ff151d3d416129f3e0da2",
+  "preprocessing": {
+    "n_test": 25000,
+    "n_train": 100000,
+    "ols_rmse": 182.7530603226784,
+    "selected_indices": [
+      12,
+      22,
+      4,
+      2,
+      10,
+      1,
+      50,
+      18
+    ],
+    "selected_names": [
+      "Wilderness_Area_4",
+      "Soil_Type_10",
+      "Horizontal_Distance_To_Roadways",
+      "Horizontal_Distance_To_Hydrology",
+      "Wilderness_Area_2",
+      "Slope",
+      "Soil_Type_38",
+      "Soil_Type_6"
+    ],
+    "x_max": [
+      1.0,
+      1.0,
+      7079.0,
+      1383.0,
+      1.0,
+      65.0,
+      1.0,
+      1.0
+    ],
+    "x_min": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "y_min": 1871.0,
+    "y_scale": 1978.0
+  },
+  "protocol_sha256": "508d0ff3f405b34e03434664dde907d70ec0d14d201f81939db431cdc48caf33",
+  "record": {
+    "coefficients": [
+      0.3856993568019491,
+      -0.2016971941863484,
+      -0.10100504981146011,
+      0.2564442818768147,
+      0.2317886829876617,
+      0.1857349968543115,
+      0.1331825490409048,
+      0.12922494864086465,
+      0.07676463006085862
+    ],
+    "epsilon": 1,
+    "method": "BinAgg-supplied",
+    "mse": 37403.945442933495,
+    "p": 8,
+    "repeat": 18,
+    "rmse": 193.40099648898786,
+    "seconds": 18.43193816067651,
+    "seed": 273203131,
+    "status": "success",
+    "warnings": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "epsilon": 1,
+      "full_cell_max_coefficient_error": 1.0292305202552754e-12,
+      "p": 8
+    },
+    {
+      "epsilon": 10,
+      "full_cell_max_coefficient_error": 1.1233063090809736e-12,
+      "p": 8
+    },
+    {
+      "epsilon": 1,
+      "full_cell_max_coefficient_error": 6.013245457126004e-12,
+      "p": 15
+    },
+    {
+      "epsilon": 10,
+      "full_cell_max_coefficient_error": 1.5751566717625565e-11,
+      "p": 15
+    },
+    {
+      "epsilon": 1,
+      "full_cell_max_coefficient_error": 4.484218552036623e-12,
+      "p": 20
+    },
+    {
+      "epsilon": 10,
+      "full_cell_max_coefficient_error": 1.556295370352956e-11,
+      "p": 20
+    }
+  ],
+  "chen_replays": 6,
+  "manifest_digest": "651e101660a52a9e9d61ccdea7a0de89049cc3bfa80643e872cb2d1b26b976ec",
+  "ols_anchors": 3,
+  "status": "passed"
+}

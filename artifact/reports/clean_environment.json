@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "python": "3.11.13",
+  "clean_install": true,
+  "dependency_check": "passed",
+  "focused_tests": 18,
+  "packages": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.7",
+    "pyarrow": "26.0.1",
+    "pytest": "8.4.2",
+    "joblib": "1.6.0"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "repeat": 0,
+  "info": {
+    "selected_indices": [
+      2
+    ],
+    "selected_names": [
+      "fare_amount"
+    ],
+    "x_min": [
+      2.5
+    ],
+    "x_max": [
+      132.5
+    ],
+    "y_min": 3.3,
+    "y_scale": 160.26,
+    "n_train": 1000,
+    "n_test": 250,
+    "ols_rmse": 3.193322543380004
+  },
+  "outcomes": {
+    "OLS": {
+      "seed": 3482669760,
+      "mse": 10.197308866058943,
+      "rmse": 3.1933225433800048,
+      "coefficients": [
+        0.023497533530637143,
+        0.9396584870558633
+      ],
+      "calibration": {},
+      "seconds": 0.000613073818385601
+    },
+    "Ada-P": {
+      "seed": 3958734068,
+      "mse": 14.629017091540623,
+      "rmse": 3.8247898101125273,
+      "coefficients": [
+        0.035926246419186646,
+        0.7913304677348263
+      ],
+      "calibration": {},
+      "seconds": 0.00044918619096279144
+    },
+    "AdaSSP": {
+      "seed": 1283750380,
+      "mse": 84.08048768694044,
+      "rmse": 9.169541301883124,
+      "coefficients": [
+        0.06997796993670824,
+        0.29621112914283443
+      ],
+      "calibration": {},
+      "seconds": 0.0005479319952428341
+    },
+    "DPrivLib": {
+      "seed": 65164615,
+      "mse": 14.063660864381074,
+      "rmse": 3.750154778723283,
+      "coefficients": [
+        0.006950623160979108,
+        1.0848966382261767
+      ],
+      "calibration": {},
+      "seconds": 0.032964935060590506
+    },
+    "BinAgg": {
+      "seed": 3507975835,
+      "mse": 26.479675849348364,
+      "rmse": 5.145840635828938,
+      "coefficients": [
+        0.05098119443672861,
+        0.6507891514110811
+      ],
+      "calibration": {},
+      "seconds": 0.015074064955115318
+    },
+    "Chen": {
+      "seed": 3260550955,
+      "mse": 226.46336901901267,
+      "rmse": 15.048699911255214,
+      "coefficients": [
+        0.03885410222829833,
+        0.03677680482331404
+      ],
+      "calibration": {
+        "samples": 1000,
+        "features": 1,
+        "dimension": 2,
+        "epsilon": 1.0,
+        "beta": 1e-06,
+        "sigma": 15.352811489672336,
+        "analytic_extension": false,
+        "bound": 1.4142135623730951,
+        "regularization": 0.03162277660168379,
+        "confidence_delta": 0.05,
+        "epochs": 4,
+        "rule": "appendix_c1",
+        "gamma": 30.88802894771348,
+        "first_half": 500,
+        "spectral_batch": 125,
+        "regression_samples": 500,
+        "unused_first_half": 0
+      },
+      "seconds": 0.0015228791162371635
+    },
+    "Naive-L": {
+      "seed": 927497336,
+      "mse": 24.515639753815208,
+      "rmse": 4.951327069969747,
+      "coefficients": [
+        0.04248313862850314,
+        0.6641150336547937
+      ],
+      "calibration": {
+        "count": 5,
+        "delta": 6.4e-07,
+        "laplace_scale": 5.0,
+        "gaussian_sd": 9.649805003006309,
+        "gaussian_ratio": 0.23172157124451356,
+        "classical_variance": 144.84941211906903
+      },
+      "seconds": 0.020246217027306557
+    },
+    "Naive-G": {
+      "seed": 3394388858,
+      "mse": 43.23649410827285,
+      "rmse": 6.57544630487337,
+      "coefficients": [
+        -0.021971476684653754,
+        1.3547454350211985
+      ],
+      "calibration": {
+        "count": 5,
+        "delta": 6.4e-07,
+        "laplace_scale": 5.0,
+        "gaussian_sd": 9.649805003006309,
+        "gaussian_ratio": 0.23172157124451356,
+        "classical_variance": 144.84941211906903
+      },
+      "seconds": 0.018707619979977608
+    }
+  }
+}

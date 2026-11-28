@@ -1,0 +1,1532 @@
+{
+  "data_sha256": "cbc6365d0b2114b749eab04ee6fbf2ced640747b09a60712893ce97ddbe3dd3e",
+  "epsilon": 10,
+  "p": 2,
+  "preprocessing": {
+    "n_test": 25000,
+    "n_train": 100000,
+    "ols_rmse": 216.2933563920955,
+    "selected_indices": [
+      12,
+      22
+    ],
+    "selected_names": [
+      "Wilderness_Area_4",
+      "Soil_Type_10"
+    ],
+    "x_max": [
+      1.0,
+      1.0
+    ],
+    "x_min": [
+      0.0,
+      0.0
+    ],
+    "y_min": 1871.0,
+    "y_scale": 1978.0
+  },
+  "protocol_sha256": "d22584109f86de41fd6941f5d5cd38df81d96467c597eb1e9d0c3a1687e4d112",
+  "records": [
+    {
+      "coefficients": [
+        0.5761907143996469,
+        -0.31278288764464496,
+        -0.10362745980415856
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.91762075908,
+      "repeat": 0,
+      "rmse": 216.29359126141273,
+      "seed": 1596841575,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761619022053542,
+        -0.31218162182883147,
+        -0.10371349016063527
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.32675154162,
+      "repeat": 1,
+      "rmse": 216.29222536083358,
+      "seed": 2044750693,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761729701038925,
+        -0.31209868489659653,
+        -0.1039822750925858
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.20327119102,
+      "repeat": 2,
+      "rmse": 216.2919399126815,
+      "seed": 2860866061,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762151975488554,
+        -0.31225355675869626,
+        -0.10407692005233624
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.316517034844,
+      "repeat": 3,
+      "rmse": 216.2922017018525,
+      "seed": 4232940572,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761857583793308,
+        -0.31242467936672935,
+        -0.1033736281690878
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.61756945046,
+      "repeat": 4,
+      "rmse": 216.2928976398681,
+      "seed": 3984446914,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761615254535708,
+        -0.31250652550599217,
+        -0.1034057515779526
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.694451286676,
+      "repeat": 5,
+      "rmse": 216.29307536601044,
+      "seed": 1284917155,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761623791351564,
+        -0.31197792775379085,
+        -0.10401728175161608
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.102315690965,
+      "repeat": 6,
+      "rmse": 216.29170653469578,
+      "seed": 2870573726,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761962948465457,
+        -0.3128611111129089,
+        -0.10334205779725747
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.05075869536,
+      "repeat": 7,
+      "rmse": 216.2938990325325,
+      "seed": 1310159029,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761587909192343,
+        -0.312364217908648,
+        -0.10365235155345931
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.50465679202,
+      "repeat": 8,
+      "rmse": 216.2926366217584,
+      "seed": 1741731045,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576174265961896,
+        -0.31310110705732636,
+        -0.10261367713996898
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.57840862959,
+      "repeat": 9,
+      "rmse": 216.29511878132985,
+      "seed": 579210865,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576188732111574,
+        -0.31233804105947227,
+        -0.1036355776312515
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.46783724271,
+      "repeat": 10,
+      "rmse": 216.29255150661731,
+      "seed": 1993229167,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761766000100293,
+        -0.312965798040447,
+        -0.10299182657915229
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.275697111,
+      "repeat": 11,
+      "rmse": 216.29441901517245,
+      "seed": 2440520465,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761816840601675,
+        -0.31240423006816975,
+        -0.10361543759167077
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.53616431197,
+      "repeat": 12,
+      "rmse": 216.29270945714276,
+      "seed": 4203937048,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761770821530016,
+        -0.3127487085797385,
+        -0.10307123828667299
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.0260193365,
+      "repeat": 13,
+      "rmse": 216.29384184330468,
+      "seed": 4054404897,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762117719101623,
+        -0.31311245844299584,
+        -0.10291573290943684
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.44671828445,
+      "repeat": 14,
+      "rmse": 216.29481435828382,
+      "seed": 1943797619,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761765171683094,
+        -0.3122400007344813,
+        -0.10411162529042704
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.32220764553,
+      "repeat": 15,
+      "rmse": 216.29221485676624,
+      "seed": 779251153,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762083327298689,
+        -0.3127425565628271,
+        -0.10334853438850694
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.919304781084,
+      "repeat": 16,
+      "rmse": 216.29359515432049,
+      "seed": 803630989,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761446607639997,
+        -0.3117988160339965,
+        -0.10392370952841512
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46781.989914469086,
+      "repeat": 17,
+      "rmse": 216.29144669743437,
+      "seed": 1010474959,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761656536490488,
+        -0.3123535968666777,
+        -0.10338446431305526
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.560934583715,
+      "repeat": 18,
+      "rmse": 216.2927667181307,
+      "seed": 3148517141,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576207592451209,
+        -0.3125844404769688,
+        -0.1037348672572756
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.681250886126,
+      "repeat": 19,
+      "rmse": 216.29304485092933,
+      "seed": 3029206171,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761826343958149,
+        -0.3127870234150515,
+        -0.10320664175653924
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.01571130516,
+      "repeat": 20,
+      "rmse": 216.29381801453587,
+      "seed": 1792470675,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761650570255257,
+        -0.3121675877021286,
+        -0.10387819009665455
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.28270489859,
+      "repeat": 21,
+      "rmse": 216.29212353874237,
+      "seed": 3235681222,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576179298674046,
+        -0.3125686882670421,
+        -0.10359248775315313
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.70173528808,
+      "repeat": 22,
+      "rmse": 216.29309220427749,
+      "seed": 1085419956,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762084162985005,
+        -0.3126834398322107,
+        -0.10317684254089354
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.91408491777,
+      "repeat": 23,
+      "rmse": 216.2935830877046,
+      "seed": 1487409889,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761750241405726,
+        -0.3125164213766291,
+        -0.10336370983426423
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.70827330948,
+      "repeat": 24,
+      "rmse": 216.29310731807772,
+      "seed": 3606348721,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761877478232384,
+        -0.312634943655416,
+        -0.10324732318971855
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.85043446442,
+      "repeat": 25,
+      "rmse": 216.2934359486307,
+      "seed": 3311808342,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761829713649899,
+        -0.31284419896600507,
+        -0.10312655882271017
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.099463614235,
+      "repeat": 26,
+      "rmse": 216.29401162217653,
+      "seed": 2648324817,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761397303025327,
+        -0.31209956325879623,
+        -0.1034462561413776
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.34888073474,
+      "repeat": 27,
+      "rmse": 216.2922765166032,
+      "seed": 1160399498,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761672726741246,
+        -0.31234989854062795,
+        -0.10373377855611751
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.47081176424,
+      "repeat": 28,
+      "rmse": 216.2925583827706,
+      "seed": 2991951329,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761949114806953,
+        -0.3123950334986781,
+        -0.10386848596748569
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.47990344151,
+      "repeat": 29,
+      "rmse": 216.29257939985254,
+      "seed": 3142619161,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761751547406572,
+        -0.3114110945862687,
+        -0.10476453502483718
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46781.628603281606,
+      "repeat": 30,
+      "rmse": 216.29061145431535,
+      "seed": 1774478888,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761771080266087,
+        -0.31259473099603946,
+        -0.10326959058497034
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.8097178368,
+      "repeat": 31,
+      "rmse": 216.29334182502427,
+      "seed": 3892621007,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761810042650272,
+        -0.31210783317317153,
+        -0.10384414647133454
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.227993483946,
+      "repeat": 32,
+      "rmse": 216.29199706296103,
+      "seed": 2605798306,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762004819734236,
+        -0.3125325866150238,
+        -0.10383003784124209
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.62017863937,
+      "repeat": 33,
+      "rmse": 216.29290367147826,
+      "seed": 2775139354,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761822349388256,
+        -0.31236483446473745,
+        -0.10369095620318512
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.48390164188,
+      "repeat": 34,
+      "rmse": 216.29258864242638,
+      "seed": 2678939676,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761047556322658,
+        -0.31211418343643227,
+        -0.1030510917847501
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.55075124643,
+      "repeat": 35,
+      "rmse": 216.29274317749645,
+      "seed": 423968462,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761881943021105,
+        -0.31305039261926604,
+        -0.10298083781105308
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.36475801304,
+      "repeat": 36,
+      "rmse": 216.29462489394655,
+      "seed": 4121607587,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761830955110072,
+        -0.31313573224115293,
+        -0.10294141652458139
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.47569423751,
+      "repeat": 37,
+      "rmse": 216.29488134081564,
+      "seed": 44791327,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761754294560623,
+        -0.31346483514264223,
+        -0.10231914854145854
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46784.12492990758,
+      "repeat": 38,
+      "rmse": 216.2963821470613,
+      "seed": 3841712311,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761918528132798,
+        -0.3125273494026542,
+        -0.10331968217172816
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.72492723188,
+      "repeat": 39,
+      "rmse": 216.29314581657894,
+      "seed": 2427354257,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761592079769093,
+        -0.31262653406364777,
+        -0.10305499670264007
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.92587829511,
+      "repeat": 40,
+      "rmse": 216.29361035013287,
+      "seed": 2939366877,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762078015470907,
+        -0.3127963254994263,
+        -0.10365664212949223
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.9197085559,
+      "repeat": 41,
+      "rmse": 216.29359608771568,
+      "seed": 2530411166,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761855415245052,
+        -0.31185448689465434,
+        -0.1042136953017192
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46781.96813757185,
+      "repeat": 42,
+      "rmse": 216.29139635586952,
+      "seed": 556089490,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761606482830038,
+        -0.31198394778416083,
+        -0.1037667030006291
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.15452085821,
+      "repeat": 43,
+      "rmse": 216.29182721697603,
+      "seed": 1973724646,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761791003569574,
+        -0.31300578613288305,
+        -0.10303779392505862
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.30172125352,
+      "repeat": 44,
+      "rmse": 216.29447917423485,
+      "seed": 1346125284,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5760897320861282,
+        -0.3131306538504086,
+        -0.10179437378823344
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46784.19269727164,
+      "repeat": 45,
+      "rmse": 216.2965388009518,
+      "seed": 2389565327,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761952115975848,
+        -0.3124221683927482,
+        -0.10371297351198056
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.52791357124,
+      "repeat": 46,
+      "rmse": 216.29269038405167,
+      "seed": 2160197467,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761710404992302,
+        -0.31237473778103375,
+        -0.10336436685893764
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.5831257622,
+      "repeat": 47,
+      "rmse": 216.2928180170627,
+      "seed": 3313436967,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762147867132801,
+        -0.31223182481694456,
+        -0.10411760504472056
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.29381410199,
+      "repeat": 48,
+      "rmse": 216.29214921975785,
+      "seed": 533266692,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761700584528704,
+        -0.3123374236753018,
+        -0.10351786664349041
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.50507247513,
+      "repeat": 49,
+      "rmse": 216.29263758268596,
+      "seed": 3204469735,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762140005625831,
+        -0.31244310844928047,
+        -0.10373095241278561
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.53784770718,
+      "repeat": 50,
+      "rmse": 216.2927133486174,
+      "seed": 1581904276,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576213453325819,
+        -0.311925791892588,
+        -0.10437509293199337
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.00933540296,
+      "repeat": 51,
+      "rmse": 216.29149159271836,
+      "seed": 3231649203,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762095228543173,
+        -0.312944679370609,
+        -0.10331812474075801
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.14217389493,
+      "repeat": 52,
+      "rmse": 216.29411035415396,
+      "seed": 2256105996,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761868180876926,
+        -0.3132526449398774,
+        -0.10279195715530258
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.66043034998,
+      "repeat": 53,
+      "rmse": 216.29530838728328,
+      "seed": 2276034809,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761849225586555,
+        -0.3126911797883176,
+        -0.10323815022283274
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.90893851956,
+      "repeat": 54,
+      "rmse": 216.29357119091534,
+      "seed": 530979169,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576101009129442,
+        -0.31225748793695424,
+        -0.10361962349866971
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.4635333599,
+      "repeat": 55,
+      "rmse": 216.29254155740068,
+      "seed": 1234019875,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762072213287187,
+        -0.3127224430611729,
+        -0.10314703421185695
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.9622922199,
+      "repeat": 56,
+      "rmse": 216.29369452718657,
+      "seed": 861600738,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761576324464122,
+        -0.31197042772782724,
+        -0.10395406931712908
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.10820102246,
+      "repeat": 57,
+      "rmse": 216.29172013977433,
+      "seed": 1088346680,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761289037843568,
+        -0.3128727313353515,
+        -0.10285340758586668
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.26501309393,
+      "repeat": 58,
+      "rmse": 216.2943943173145,
+      "seed": 4112090034,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761799912898645,
+        -0.31282492386258737,
+        -0.10284862324519257
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.19032116043,
+      "repeat": 59,
+      "rmse": 216.29422165457964,
+      "seed": 1215529459,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762229505302142,
+        -0.3134250346035359,
+        -0.1030577759953991
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.7719045879,
+      "repeat": 60,
+      "rmse": 216.29556607704166,
+      "seed": 3685535838,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761824203286512,
+        -0.3127722919044616,
+        -0.10326739095020772
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.98294255732,
+      "repeat": 61,
+      "rmse": 216.29374226398073,
+      "seed": 2336133842,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576206958683106,
+        -0.3120625238619953,
+        -0.10393909006167165
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.16405653644,
+      "repeat": 62,
+      "rmse": 216.29184926052216,
+      "seed": 317249795,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761982402786412,
+        -0.3130429521902565,
+        -0.10306707498279322
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.323706427596,
+      "repeat": 63,
+      "rmse": 216.294529996548,
+      "seed": 2135659761,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762146341633136,
+        -0.3128866543384923,
+        -0.10326961790468384
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.08884876645,
+      "repeat": 64,
+      "rmse": 216.2939870841685,
+      "seed": 3061184395,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576187355893782,
+        -0.31241564131321825,
+        -0.10366506037981005
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.534041491024,
+      "repeat": 65,
+      "rmse": 216.29270454985536,
+      "seed": 4107304255,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761830090551199,
+        -0.3123673527550793,
+        -0.10370437230607876
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.48334870985,
+      "repeat": 66,
+      "rmse": 216.29258736422256,
+      "seed": 520811000,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761874582466224,
+        -0.31288106769816215,
+        -0.10314826382525548
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.12876283433,
+      "repeat": 67,
+      "rmse": 216.29407935224285,
+      "seed": 3805383037,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761806594653386,
+        -0.31292544083296986,
+        -0.10316482713425768
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.17466760889,
+      "repeat": 68,
+      "rmse": 216.29418546879361,
+      "seed": 772312003,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761650260367106,
+        -0.31267556380528844,
+        -0.10334460260241381
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.87350842815,
+      "repeat": 69,
+      "rmse": 216.29348928811552,
+      "seed": 460045182,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761558360855769,
+        -0.31268363990804005,
+        -0.10299883331750606
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.00332777637,
+      "repeat": 70,
+      "rmse": 216.293789387898,
+      "seed": 374584433,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761745287573454,
+        -0.31257294657489765,
+        -0.1034289366521222
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.74436568472,
+      "repeat": 71,
+      "rmse": 216.29319075200846,
+      "seed": 1703948718,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761583088541505,
+        -0.3127138213313331,
+        -0.10297297940084144
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.04091254023,
+      "repeat": 72,
+      "rmse": 216.29387627147523,
+      "seed": 2757003153,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762052111962123,
+        -0.3125557057645133,
+        -0.10367205258495735
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.66191440296,
+      "repeat": 73,
+      "rmse": 216.29300015119065,
+      "seed": 2803429431,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762163508740477,
+        -0.3123858544587316,
+        -0.10419202927381147
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.446688409604,
+      "repeat": 74,
+      "rmse": 216.29250261719568,
+      "seed": 156154115,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761492796737879,
+        -0.312380046626315,
+        -0.10319699249536902
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.65918581836,
+      "repeat": 75,
+      "rmse": 216.29299384357867,
+      "seed": 2078735373,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761932760203154,
+        -0.3122964793664932,
+        -0.10375222453607592
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.404505236744,
+      "repeat": 76,
+      "rmse": 216.29240510299186,
+      "seed": 126597574,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761926653747463,
+        -0.31309054203818454,
+        -0.10309097738553762
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.37267368875,
+      "repeat": 77,
+      "rmse": 216.29464319231013,
+      "seed": 425001959,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761515677860491,
+        -0.3123105014691804,
+        -0.1033857770764006
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.53141910722,
+      "repeat": 78,
+      "rmse": 216.29269848773725,
+      "seed": 1793969267,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761500419685051,
+        -0.31202496746993097,
+        -0.10341611769827812
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.29959842321,
+      "repeat": 79,
+      "rmse": 216.2921625913043,
+      "seed": 1900842517,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761643814883374,
+        -0.31252322813810074,
+        -0.10350413923770255
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.683962509516,
+      "repeat": 80,
+      "rmse": 216.29305111933095,
+      "seed": 1690514744,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761451022776339,
+        -0.31249915980170534,
+        -0.10313804560727584
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.7867426481,
+      "repeat": 81,
+      "rmse": 216.29328871383896,
+      "seed": 3248238620,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576191039247505,
+        -0.3126102333220875,
+        -0.10343286510787247
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.77165861921,
+      "repeat": 82,
+      "rmse": 216.2932538444489,
+      "seed": 3007755943,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761499583682721,
+        -0.3127648534043858,
+        -0.10294919588777755
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.104189578946,
+      "repeat": 83,
+      "rmse": 216.29402254703885,
+      "seed": 731512881,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761725084640293,
+        -0.31237513971926517,
+        -0.1033076468168569
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.60229758497,
+      "repeat": 84,
+      "rmse": 216.29286233619678,
+      "seed": 3202326650,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761612286147839,
+        -0.3127429813193725,
+        -0.10323630944534107
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.97428735028,
+      "repeat": 85,
+      "rmse": 216.29372225598755,
+      "seed": 426574867,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761526977990722,
+        -0.3120238074749037,
+        -0.10363306862728615
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.22458017972,
+      "repeat": 86,
+      "rmse": 216.29198917246038,
+      "seed": 3328007747,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761884143972049,
+        -0.3118984163228332,
+        -0.10392319311629207
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.042728925735,
+      "repeat": 87,
+      "rmse": 216.29156878835045,
+      "seed": 4182819381,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5762049588041394,
+        -0.312141710955488,
+        -0.10398898579232588
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.22535821891,
+      "repeat": 88,
+      "rmse": 216.2919909710457,
+      "seed": 566262667,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.576170079004286,
+        -0.31178792060551674,
+        -0.10408692233907695
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46781.938511789,
+      "repeat": 89,
+      "rmse": 216.29132787004892,
+      "seed": 11142413,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761414073837805,
+        -0.31278411076142043,
+        -0.10330602316736492
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.013549802396,
+      "repeat": 90,
+      "rmse": 216.293813017854,
+      "seed": 1709940997,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761329577236213,
+        -0.3121401626249419,
+        -0.10346046030709803
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.37979953869,
+      "repeat": 91,
+      "rmse": 216.29234799118228,
+      "seed": 53161944,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761982034224222,
+        -0.3125149609301922,
+        -0.10344764854116839
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.673365975475,
+      "repeat": 92,
+      "rmse": 216.29302662354945,
+      "seed": 586610861,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761745158590595,
+        -0.31282927189997367,
+        -0.10282646456558599
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.20677527054,
+      "repeat": 93,
+      "rmse": 216.29425969098335,
+      "seed": 4152622915,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761620883347647,
+        -0.31272801767310066,
+        -0.10289062614271469
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.08799607421,
+      "repeat": 94,
+      "rmse": 216.29398511302668,
+      "seed": 3576163246,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761797167127275,
+        -0.31281427033073694,
+        -0.10336137937480401
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.004788786224,
+      "repeat": 95,
+      "rmse": 216.29379276527152,
+      "seed": 3204752294,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761856913130656,
+        -0.3126954933094277,
+        -0.10318461110605957
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46782.93030444186,
+      "repeat": 96,
+      "rmse": 216.29362058193456,
+      "seed": 96329181,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761559516318223,
+        -0.3129211437427884,
+        -0.10261550538360067
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.40711436175,
+      "repeat": 97,
+      "rmse": 216.2947228074734,
+      "seed": 3715239012,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761379273716224,
+        -0.31288524740457885,
+        -0.10261429837587457
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.383839177826,
+      "repeat": 98,
+      "rmse": 216.29466900313986,
+      "seed": 853090977,
+      "status": "success",
+      "warnings": []
+    },
+    {
+      "coefficients": [
+        0.5761438832358308,
+        -0.3127143839657888,
+        -0.10291231645488469
+      ],
+      "error": null,
+      "failure_stage": null,
+      "mse": 46783.07584998974,
+      "repeat": 99,
+      "rmse": 216.29395703530355,
+      "seed": 723982416,
+      "status": "success",
+      "warnings": []
+    }
+  ],
+  "witness_sha256": "59512994348526eebb6c6168609065c2166cbd2495201bcb0fc8c8772cc318ec"
+}

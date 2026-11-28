@@ -1,0 +1,357 @@
+{
+  "cells": 12,
+  "existing_archived_cell_anchors": 3,
+  "independent_replays": 12,
+  "manifest_digest": "0ad4e405ec3ebded59ec5d88f283be7e98e5c99cc40f45e02b09760e9060b566",
+  "preprocessing": {
+    "1": {
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 220.41511547523942,
+      "selected_indices": [
+        12
+      ],
+      "selected_names": [
+        "Wilderness_Area_4"
+      ],
+      "x_max": [
+        1.0
+      ],
+      "x_min": [
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    "12": {
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 171.57499780627344,
+      "selected_indices": [
+        12,
+        22,
+        4,
+        2,
+        10,
+        1,
+        50,
+        18,
+        52,
+        13,
+        6,
+        51
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Hydrology",
+        "Wilderness_Area_2",
+        "Slope",
+        "Soil_Type_38",
+        "Soil_Type_6",
+        "Soil_Type_40",
+        "Soil_Type_1",
+        "Hillshade_Noon",
+        "Soil_Type_39"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0,
+        1383.0,
+        1.0,
+        65.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        254.0,
+        1.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    "2": {
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 216.2933563920955,
+      "selected_indices": [
+        12,
+        22
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10"
+      ],
+      "x_max": [
+        1.0,
+        1.0
+      ],
+      "x_min": [
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    "24": {
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 141.1797226277414,
+      "selected_indices": [
+        12,
+        22,
+        4,
+        2,
+        10,
+        1,
+        50,
+        18,
+        52,
+        13,
+        6,
+        51,
+        14,
+        16,
+        15,
+        44,
+        34,
+        17,
+        8,
+        23,
+        9,
+        35,
+        24,
+        29
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Hydrology",
+        "Wilderness_Area_2",
+        "Slope",
+        "Soil_Type_38",
+        "Soil_Type_6",
+        "Soil_Type_40",
+        "Soil_Type_1",
+        "Hillshade_Noon",
+        "Soil_Type_39",
+        "Soil_Type_2",
+        "Soil_Type_4",
+        "Soil_Type_3",
+        "Soil_Type_32",
+        "Soil_Type_22",
+        "Soil_Type_5",
+        "Horizontal_Distance_To_Fire_Points",
+        "Soil_Type_11",
+        "Wilderness_Area_1",
+        "Soil_Type_23",
+        "Soil_Type_12",
+        "Soil_Type_17"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0,
+        1383.0,
+        1.0,
+        65.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        254.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        7172.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    "3": {
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 209.11139067028617,
+      "selected_indices": [
+        12,
+        22,
+        4
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    "4": {
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 198.62185445380527,
+      "selected_indices": [
+        12,
+        22,
+        4,
+        2
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Hydrology"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0,
+        1383.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    "5": {
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 187.7101992435874,
+      "selected_indices": [
+        12,
+        22,
+        4,
+        2,
+        10
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Hydrology",
+        "Wilderness_Area_2"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0,
+        1383.0,
+        1.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    "6": {
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 187.49561587680353,
+      "selected_indices": [
+        12,
+        22,
+        4,
+        2,
+        10,
+        1
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Hydrology",
+        "Wilderness_Area_2",
+        "Slope"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0,
+        1383.0,
+        1.0,
+        65.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    }
+  },
+  "status": "passed"
+}

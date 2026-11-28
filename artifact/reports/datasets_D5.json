@@ -1,0 +1,210 @@
+{
+  "D5": {
+    "id": "D5",
+    "name": "YearMSD",
+    "rows": 62500,
+    "features": 90,
+    "loader_kwargs": {
+      "n_train": 50000,
+      "random_state": 42,
+      "csv_path": "/home/shsivaba/projects_dpmacadam/copilot/probes_artifact_2027_2/datasets/sources/yearpredictionmsd.zip"
+    },
+    "snapshot_sha256": "6a17754b592b40d55aae4b9a89292424cc3ccd0a6e5bc4ac952c93690066cb2b",
+    "source_sha256": "06f801af323bb7798e800583acce4ea1ed2697ac12c23f4424aea0a7a3d09e11",
+    "external_loader_sha256": "290459a0924370d096de53ba35b5cab62a92dbca7958c6957114dc982d459a50",
+    "preprocessing": [
+      {
+        "selected_indices": [
+          0
+        ],
+        "selected_names": [
+          "timbre_0"
+        ],
+        "x_min": [
+          1.749
+        ],
+        "x_max": [
+          61.08141
+        ],
+        "y_min": 1925.0,
+        "y_scale": 85.0,
+        "n_train": 50000,
+        "n_test": 12500,
+        "ols_rmse": 10.507067413178325,
+        "p": 1,
+        "published_ols": 10.507,
+        "matches_published_rounding": true
+      },
+      {
+        "selected_indices": [
+          0,
+          5
+        ],
+        "selected_names": [
+          "timbre_0",
+          "timbre_5"
+        ],
+        "x_min": [
+          1.749,
+          -72.30399
+        ],
+        "x_max": [
+          61.08141,
+          83.26873
+        ],
+        "y_min": 1925.0,
+        "y_scale": 85.0,
+        "n_train": 50000,
+        "n_test": 12500,
+        "ols_rmse": 10.425516041243817,
+        "p": 2,
+        "published_ols": 10.426,
+        "matches_published_rounding": true
+      },
+      {
+        "selected_indices": [
+          0,
+          5,
+          2
+        ],
+        "selected_names": [
+          "timbre_0",
+          "timbre_5",
+          "timbre_2"
+        ],
+        "x_min": [
+          1.749,
+          -72.30399,
+          -257.08
+        ],
+        "x_max": [
+          61.08141,
+          83.26873,
+          281.15389
+        ],
+        "y_min": 1925.0,
+        "y_scale": 85.0,
+        "n_train": 50000,
+        "n_test": 12500,
+        "ols_rmse": 10.230416230924627,
+        "p": 3,
+        "published_ols": 10.23,
+        "matches_published_rounding": true
+      },
+      {
+        "selected_indices": [
+          0,
+          5,
+          2,
+          62
+        ],
+        "selected_names": [
+          "timbre_0",
+          "timbre_5",
+          "timbre_2",
+          "timbre_62"
+        ],
+        "x_min": [
+          1.749,
+          -72.30399,
+          -257.08,
+          -308.04765
+        ],
+        "x_max": [
+          61.08141,
+          83.26873,
+          281.15389,
+          456.92603
+        ],
+        "y_min": 1925.0,
+        "y_scale": 85.0,
+        "n_train": 50000,
+        "n_test": 12500,
+        "ols_rmse": 10.230555462007304,
+        "p": 4,
+        "published_ols": 10.231,
+        "matches_published_rounding": true
+      },
+      {
+        "selected_indices": [
+          0,
+          5,
+          2,
+          62,
+          39
+        ],
+        "selected_names": [
+          "timbre_0",
+          "timbre_5",
+          "timbre_2",
+          "timbre_62",
+          "timbre_39"
+        ],
+        "x_min": [
+          1.749,
+          -72.30399,
+          -257.08,
+          -308.04765,
+          -4342.10506
+        ],
+        "x_max": [
+          61.08141,
+          83.26873,
+          281.15389,
+          456.92603,
+          4771.50294
+        ],
+        "y_min": 1925.0,
+        "y_scale": 85.0,
+        "n_train": 50000,
+        "n_test": 12500,
+        "ols_rmse": 10.210331520471183,
+        "p": 5,
+        "published_ols": 10.21,
+        "matches_published_rounding": true
+      },
+      {
+        "selected_indices": [
+          0,
+          5,
+          2,
+          62,
+          39,
+          6
+        ],
+        "selected_names": [
+          "timbre_0",
+          "timbre_5",
+          "timbre_2",
+          "timbre_62",
+          "timbre_39",
+          "timbre_6"
+        ],
+        "x_min": [
+          1.749,
+          -72.30399,
+          -257.08,
+          -308.04765,
+          -4342.10506,
+          -188.214
+        ],
+        "x_max": [
+          61.08141,
+          83.26873,
+          281.15389,
+          456.92603,
+          4771.50294,
+          140.5584
+        ],
+        "y_min": 1925.0,
+        "y_scale": 85.0,
+        "n_train": 50000,
+        "n_test": 12500,
+        "ols_rmse": 10.206206955715677,
+        "p": 6,
+        "published_ols": 10.206,
+        "matches_published_rounding": true
+      }
+    ]
+  }
+}

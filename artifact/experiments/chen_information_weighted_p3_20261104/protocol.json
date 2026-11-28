@@ -1,0 +1,40 @@
+{
+  "gamma_constant_status": "public C=1 instantiation; theorem sufficient constant unknown",
+  "methods": [
+    "Chen-composed-eps1",
+    "Chen-literal-alpha1"
+  ],
+  "model": "uniform features, clipped response 0.2+0.2*sum(x)+N(0,0.03^2)",
+  "n_test": 6000,
+  "n_total": 30000,
+  "n_train": 24000,
+  "numpy_version": "1.26.4",
+  "p": 3,
+  "privacy_scope": "replace-one approximate DP; not matched pure add/remove epsilon",
+  "python_version": "3.11.13 (main, Oct  7 2025, 15:34:32) [Clang 20.1.4 ]",
+  "repeats": 100,
+  "schema": 1,
+  "settings": {
+    "alpha": 1.0,
+    "beta": 1.736111111111111e-09,
+    "bound": 2.0,
+    "confidence_delta": 0.05,
+    "dimension": 4,
+    "epochs": 4,
+    "gamma": 2.9725088359705927,
+    "gamma_constant": 1.0,
+    "regularization": 0.006454972243679028,
+    "samples": 24000,
+    "spectral_sigma": 18.3686293230755
+  },
+  "sources": {
+    "chen_information_weighted_p3_20261104/DESIGN.md": "b700ebc8272fc64c241667cfffe9667471da768586ec947910ba303064c32d84",
+    "chen_information_weighted_p3_20261104/algorithm.py": "b26b1b220a0d29a5de27fdd18f4d3b0d860177742de3e020d33a7b29d0e8c243",
+    "chen_information_weighted_p3_20261104/paper_v2.pdf": "fa6d1906437b5f63fe66c95a3db8c1417485fafeef67086e909c7ee5db4ad333",
+    "chen_information_weighted_p3_20261104/run_benchmark.py": "7c9042ee2b021ad65ce7a969c2c3559e419e72ebc59be723ca4c73a347c23664",
+    "chen_information_weighted_p3_20261104/test_algorithm.py": "6e2161c4b9f9c9d7909b52b036df735d88e8c865d32a5617583907d1cab9d97b",
+    "probes_baseline_replication_20261103/artifacts/supplied-iid-p3-100.csv": "b159b75c096ebb523379478a6943093e70cc686bb63f457bff4c7fba334973dd",
+    "probes_baseline_replication_20261103/supplied/PROBES/experiments/synthetic_common.py": "c174b3b7ffb7a76ca2c580f1156c251068df4937116edbb3a8b27d74c14e8d1d",
+    "probes_baseline_replication_20261103/supplied/PROBES/utils/synthetic.py": "e3aecd808ef2c445fe89d445be4f8fe16493ff618e9e6f835d267a9534fa88cd"
+  }
+}

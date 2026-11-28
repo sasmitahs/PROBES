@@ -1,0 +1,75 @@
+{
+  "noise": [],
+  "prediction_sha256": "721f7b9d71910103f7e9f179ac8191e6e69b1f912cf1cf6878b6f2d5c1427104",
+  "preprocessing": {
+    "n_test": 25000,
+    "n_train": 100000,
+    "ols_rmse": 182.7530603226784,
+    "selected_indices": [
+      12,
+      22,
+      4,
+      2,
+      10,
+      1,
+      50,
+      18
+    ],
+    "selected_names": [
+      "Wilderness_Area_4",
+      "Soil_Type_10",
+      "Horizontal_Distance_To_Roadways",
+      "Horizontal_Distance_To_Hydrology",
+      "Wilderness_Area_2",
+      "Slope",
+      "Soil_Type_38",
+      "Soil_Type_6"
+    ],
+    "x_max": [
+      1.0,
+      1.0,
+      7079.0,
+      1383.0,
+      1.0,
+      65.0,
+      1.0,
+      1.0
+    ],
+    "x_min": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "y_min": 1871.0,
+    "y_scale": 1978.0
+  },
+  "protocol_sha256": "508d0ff3f405b34e03434664dde907d70ec0d14d201f81939db431cdc48caf33",
+  "record": {
+    "coefficients": [
+      0.47578972443657924,
+      -0.22684653558666937,
+      -0.10191225581151424,
+      0.15082833930839531,
+      0.2277906214780828,
+      0.15443572778152015,
+      -0.04728651918154949,
+      0.13103489115903447,
+      -0.04184889663188298
+    ],
+    "epsilon": 1,
+    "method": "DiffPrivLib-modified-supplied",
+    "mse": 33588.606490667924,
+    "p": 8,
+    "repeat": 17,
+    "rmse": 183.27194681856776,
+    "seconds": 0.031215443275868893,
+    "seed": 1179510954,
+    "status": "success",
+    "warnings": []
+  }
+}

@@ -1,0 +1,1110 @@
+{
+  "cell": [
+    "D1",
+    1
+  ],
+  "checksum": "c74b2b6bae4d2203ee82b3045e53ecd53a86175398228df3af3527f5a692e3e1",
+  "outcomes": [
+    {
+      "coefficients": [
+        0.24020173569686085,
+        0.431928817478866
+      ],
+      "prediction_sha256": "4a2f7dbd9b11dc20fb7645a87396343d84e198031006ee49539276bbe915468d",
+      "repeat": 0,
+      "rmse": 1.0147495525249537,
+      "seed": 15906669596018459975,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23326790863723007,
+        0.4441437943307754
+      ],
+      "prediction_sha256": "af421ede59627b0f19879c33f0f2ea12a071d2bdbdd7a8066ea214223fe194ea",
+      "repeat": 1,
+      "rmse": 1.0162671892153852,
+      "seed": 15024872464735028555,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.25685718107738303,
+        0.35223235201916675
+      ],
+      "prediction_sha256": "fe98990a74e4835d285bb1f5f23b6127584f750a60d32ae1d84a2860b318c158",
+      "repeat": 2,
+      "rmse": 1.0425757762018455,
+      "seed": 12912865735946500921,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.244207589424264,
+        0.42650048270171803
+      ],
+      "prediction_sha256": "5ce8d49da1f32628eff780f44d79c9c116cbb8da5f4783047a048959ee2420ab",
+      "repeat": 3,
+      "rmse": 1.0131241632149317,
+      "seed": 222706397090088712,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.25112168645316546,
+        0.39038177677701874
+      ],
+      "prediction_sha256": "1ab23e24817bf1b998960e40d1624c8d68bc15a123b045351090913484050bb1",
+      "repeat": 4,
+      "rmse": 1.026316976253065,
+      "seed": 1242301281978375093,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24215805416473654,
+        0.415086996412381
+      ],
+      "prediction_sha256": "daee5f84508631cb174b0b7b37648843edc722ca6b50ecb4819dda8b30933619",
+      "repeat": 5,
+      "rmse": 1.0224449288951025,
+      "seed": 14893081645627209016,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23632193259528084,
+        0.4452415580503141
+      ],
+      "prediction_sha256": "4bcddf7e3820bd4915b2886a230855d5b9d8d7403dfa6b9765404ea17058b0ad",
+      "repeat": 6,
+      "rmse": 1.0116456778011924,
+      "seed": 15608048304779844304,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2465145481990087,
+        0.3952490030184888
+      ],
+      "prediction_sha256": "97a666d9d491cb83967edfb7bfd343aeda70dc16be73fd9ade61ce594bc4cfdd",
+      "repeat": 7,
+      "rmse": 1.0290345665155267,
+      "seed": 8704418151920375836,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23040395610274111,
+        0.4344166567199714
+      ],
+      "prediction_sha256": "52a744d1b9f7e9b784b68a8017cd96a09a0b36796bbb1cd3649627ec10e3e779",
+      "repeat": 8,
+      "rmse": 1.0263102454141206,
+      "seed": 2963158293605433795,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2369556032702245,
+        0.44587288767457195
+      ],
+      "prediction_sha256": "23582995fab9d0686fb14de781cc1c0e0995ba8e19bb7b1e1a7e2b40755252c9",
+      "repeat": 9,
+      "rmse": 1.0104762907456581,
+      "seed": 15666560300318426792,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2558366254779531,
+        0.3818908701350767
+      ],
+      "prediction_sha256": "e95abb72f86e16c58fa2a6c574f5904b6c55ecdbc4dcdff35d789210acbf7433",
+      "repeat": 10,
+      "rmse": 1.02588205465621,
+      "seed": 7272086608024192179,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2387020307366103,
+        0.4444491903444322
+      ],
+      "prediction_sha256": "261cda37a4949062e9be8e4a257ec483a93bc71c790168ac8d2b64586a0a0251",
+      "repeat": 11,
+      "rmse": 1.009173010278777,
+      "seed": 8841144392754860439,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24244844809938745,
+        0.40449095719616895
+      ],
+      "prediction_sha256": "1acf2c69870771a403777cc2979d071a686efd6d1dc2c596e35f8b97f6a6c0aa",
+      "repeat": 12,
+      "rmse": 1.0285816420384253,
+      "seed": 1593132144752513459,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23002683616962075,
+        0.4216783404788818
+      ],
+      "prediction_sha256": "5a107088127830a46a2c4b055f5218856c9bedae7846fd853a930984ef321bb3",
+      "repeat": 13,
+      "rmse": 1.0350903472370478,
+      "seed": 10373608183354527145,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2466463341047906,
+        0.4010259752576242
+      ],
+      "prediction_sha256": "4bcf886754c65cdbc156f51cc9731192098fcfa71f5a86db6a54bf92dad79763",
+      "repeat": 14,
+      "rmse": 1.0253473935469244,
+      "seed": 16792861028969445575,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24686829699744847,
+        0.3796434601523095
+      ],
+      "prediction_sha256": "2ec5afca7b674b92151cc67ff8d772e1e8eef3dd95bc5dc791b1c0854eea7f80",
+      "repeat": 15,
+      "rmse": 1.0382843688624062,
+      "seed": 1172794263191057037,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24799869274472355,
+        0.40766384429253455
+      ],
+      "prediction_sha256": "04589999adb4f5dc85978688f58710995caf52403d02c54084c8d798e4f9c120",
+      "repeat": 16,
+      "rmse": 1.0197381199516806,
+      "seed": 3621741268124302831,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24432252186261896,
+        0.38348828664611895
+      ],
+      "prediction_sha256": "46dc4df3f070f87dfd179734a2f5b54474c8b5b10a8156f077182cbacd2ab055",
+      "repeat": 17,
+      "rmse": 1.0392793806864287,
+      "seed": 449573220914886963,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2520360142232501,
+        0.3626010697805707
+      ],
+      "prediction_sha256": "e272c674039779fc660556d7a5fb3bdde90917434d7d22ed094d4fa5cc299d44",
+      "repeat": 18,
+      "rmse": 1.0422256632118028,
+      "seed": 6544947330529410300,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23192895073143752,
+        0.4494772262991183
+      ],
+      "prediction_sha256": "1398dd2e49599bec3bbb96dbaa785174dc8172b74e45941321939f097228a16b",
+      "repeat": 19,
+      "rmse": 1.0147852606310535,
+      "seed": 17161192844435826914,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23416715026695736,
+        0.40605627457624094
+      ],
+      "prediction_sha256": "2e00c99147d48460621c765f860817ebe69b1d39df7b6eb9c536fe2473af3cd6",
+      "repeat": 20,
+      "rmse": 1.0391509722035317,
+      "seed": 4440252358382415249,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24013024664387453,
+        0.4349753465854198
+      ],
+      "prediction_sha256": "6d0adcdc5d1e8f634f252bf3531fc99a8467e3632f1fe8bc2060e90d927bd90e",
+      "repeat": 21,
+      "rmse": 1.0130254429179535,
+      "seed": 3256694686814564726,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23357596834735317,
+        0.46841130628311456
+      ],
+      "prediction_sha256": "cc27bd2b8a3494be65129d63ffec8cc8977edd37f7b826f965c0e47b4081d7bd",
+      "repeat": 22,
+      "rmse": 1.0013904990587987,
+      "seed": 965321145633936659,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22835330839845464,
+        0.4642387554933421
+      ],
+      "prediction_sha256": "c301b613c21186772acee9215b8bad1d2da8fe3f0d14e67f38c7661da1fd6170",
+      "repeat": 23,
+      "rmse": 1.0105566070272358,
+      "seed": 5300512150908889828,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23024096066018748,
+        0.43563746445667384
+      ],
+      "prediction_sha256": "38abee25720e102ce1cebeb09777d5cc6345fafa8a8f665b76ce4f448d7582f0",
+      "repeat": 24,
+      "rmse": 1.0257661958342528,
+      "seed": 13592929686190885763,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23264307911565807,
+        0.46953328871555855
+      ],
+      "prediction_sha256": "bb2afdbe12e5ce6dee973c0224634fa5ed10697c1d0c066ed8d2d6a5e9f7c12e",
+      "repeat": 25,
+      "rmse": 1.00187575135452,
+      "seed": 14095097700089074671,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2242227910377826,
+        0.48409527867681346
+      ],
+      "prediction_sha256": "4db88708aa4684f6a8aa62862bb0a0ec6c1cd5533796d6545c86bf4128aa0c63",
+      "repeat": 26,
+      "rmse": 1.0040590293389386,
+      "seed": 4489834807532789400,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24436360761715614,
+        0.41040803789936897
+      ],
+      "prediction_sha256": "2af7cbe2cb97fb9d30826cbb7428aeed0bcecdd103b67ad69f59125c3ff9d23c",
+      "repeat": 27,
+      "rmse": 1.0225065819461094,
+      "seed": 11865084356659376076,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24362509308270489,
+        0.4240850834416176
+      ],
+      "prediction_sha256": "f5072b085c1c615eaa18e5d2cf566c8a927efc914009ff834a697f62147ea0ca",
+      "repeat": 28,
+      "rmse": 1.0152355529653099,
+      "seed": 13220512257600762502,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2330911069542323,
+        0.42380581923194266
+      ],
+      "prediction_sha256": "dc7c493da2439c01ab51ae562f67c2c57cad5d6a21aa712a0b85453d4f57a713",
+      "repeat": 29,
+      "rmse": 1.029236926701474,
+      "seed": 1868196386889414955,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.243073694822051,
+        0.4109067145275149
+      ],
+      "prediction_sha256": "aa0087597a82da094e16268854bddc8d518116f5c62154294641e657cb92af39",
+      "repeat": 30,
+      "rmse": 1.0238273031481913,
+      "seed": 2201268280606332785,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22540168157247673,
+        0.48576809092354506
+      ],
+      "prediction_sha256": "b8c99529766cad4c0014e1b8f70ce1f580e6531a324910dd23708ce7c707e3f0",
+      "repeat": 31,
+      "rmse": 1.0014901839135208,
+      "seed": 7293381515285335831,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22486404244766967,
+        0.4737001282249523
+      ],
+      "prediction_sha256": "d661c4a689ded292b85ac5bc4981b2338d73044c574dec1afc019606facc1d64",
+      "repeat": 32,
+      "rmse": 1.0095165586635586,
+      "seed": 861224117340618799,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2506117128608833,
+        0.35355026183814103
+      ],
+      "prediction_sha256": "3455f138a566f365b1e610de3f339ace16d470dcdd2a1ce11d556a144fa9a72b",
+      "repeat": 33,
+      "rmse": 1.04988622595118,
+      "seed": 16862726759705532246,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22644913483884804,
+        0.4662940446405694
+      ],
+      "prediction_sha256": "db208ff5d56e00660003654d0ba9cebc1c4ce55548b403fe54098958a203a46d",
+      "repeat": 34,
+      "rmse": 1.0118886386533081,
+      "seed": 17239960341364724770,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2556228243762485,
+        0.40038605094505475
+      ],
+      "prediction_sha256": "164a1a10819a197315dfc491dc64e2b5d76e0b0c9ed699e3a7a95c1578e8eafe",
+      "repeat": 35,
+      "rmse": 1.0154552460296482,
+      "seed": 4402220469511810880,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23897927913737235,
+        0.46048695784104493
+      ],
+      "prediction_sha256": "e093834792b423ba987914cfedb4bcd2abe009913662bea9b12df16809ac6536",
+      "repeat": 36,
+      "rmse": 0.9996011898093001,
+      "seed": 13853062472375572663,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.25512514012863263,
+        0.3748146833866859
+      ],
+      "prediction_sha256": "c0d3d11ada86f8a310b80821904f1f1d85fd08d47fa9e5a0d92045a3b1980dd8",
+      "repeat": 37,
+      "rmse": 1.0309032058774548,
+      "seed": 14036514170537526003,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.254447102269147,
+        0.41214582875973205
+      ],
+      "prediction_sha256": "e3a2faa658c2f189813146af4985240ec400f8951f792bc9172cf8edf845697f",
+      "repeat": 38,
+      "rmse": 1.010082192535797,
+      "seed": 4626111057558122998,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24544026189481574,
+        0.4152251771132185
+      ],
+      "prediction_sha256": "73b0caf5a6240b3ee424350ff4c8e82b99599d8351e1f82bbd2c7d4ea98178d2",
+      "repeat": 39,
+      "rmse": 1.018303851435713,
+      "seed": 1297899677246670150,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2329694794297845,
+        0.41813973335764226
+      ],
+      "prediction_sha256": "74d9efac9b3a4aacb47739fc05a5f2bcdd0fe83e04f67f5e6a90d452a88fbafb",
+      "repeat": 40,
+      "rmse": 1.0330498599935987,
+      "seed": 6413210044657657741,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22835298961412598,
+        0.45693883451492856
+      ],
+      "prediction_sha256": "cdbf1776c23009c862cac3ab1c8263c30da3492e068a99a1459e2563fc46c2e5",
+      "repeat": 41,
+      "rmse": 1.0150436436294894,
+      "seed": 14603763311440959727,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2428892814968269,
+        0.4236858792339411
+      ],
+      "prediction_sha256": "78034f2d9ba5ca459da168dac259684f205cc330c2e89c514fbaed68e90c5938",
+      "repeat": 42,
+      "rmse": 1.0163610515580632,
+      "seed": 10843081506363372932,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24439408514944386,
+        0.36633560574605917
+      ],
+      "prediction_sha256": "c2a8b2f264d22a7a0bdcc30352b35b424c12cbda91c0f261a4e3232084ed012d",
+      "repeat": 43,
+      "rmse": 1.050281264105825,
+      "seed": 9062754484171238515,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2288445590306347,
+        0.42688775575746135
+      ],
+      "prediction_sha256": "0f3dba2c3859a679e3c34997cf64efded16c93f23885007a2420ab563f8dbec6",
+      "repeat": 44,
+      "rmse": 1.0334571307213694,
+      "seed": 11985336159917262998,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23581562888751417,
+        0.4320454976845696
+      ],
+      "prediction_sha256": "7c49925bbb400decebd7bc08c8be9b515ddfedc5c17c4f5ebdc71c50f457e033",
+      "repeat": 45,
+      "rmse": 1.0203119294829965,
+      "seed": 4654552585696699371,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24449060029477138,
+        0.4118257700355593
+      ],
+      "prediction_sha256": "d36b45a2e4b6986642030ccc8b3593d4a597f4cafe0a644372451ecafd479bbc",
+      "repeat": 46,
+      "rmse": 1.0214935729069496,
+      "seed": 234286620579480389,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2460369984247047,
+        0.3977228548134375
+      ],
+      "prediction_sha256": "0ade87d8264dceaa0a57d3890c20aca0f9d897f1bd4655008d2c7cbd80fe25b4",
+      "repeat": 47,
+      "rmse": 1.0281234651199618,
+      "seed": 8590008311811689739,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24991072057526809,
+        0.37806108949222395
+      ],
+      "prediction_sha256": "000465da7a23aadb956e673a0b0b9c08c0581683cf542f7630a8b80092d8db01",
+      "repeat": 48,
+      "rmse": 1.0353127082995548,
+      "seed": 15022173517727292316,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24275524141785915,
+        0.38952639125929855
+      ],
+      "prediction_sha256": "41362300a43f6103f6b0bf629c2813f385643f3f8feeb66f00788ddc4502fdfb",
+      "repeat": 49,
+      "rmse": 1.037578751088283,
+      "seed": 13537217436361335433,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23704337139020887,
+        0.4407394391622261
+      ],
+      "prediction_sha256": "30a0e225509227c08a09413d689f6920001f2d15e57ad72de40fac3f4765827f",
+      "repeat": 50,
+      "rmse": 1.013430436030102,
+      "seed": 5540174880639177051,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23939484831016153,
+        0.40881647246262043
+      ],
+      "prediction_sha256": "9ca4e265efdbeb03961497fad21dc8115c24ec75b01e8fb7ebbea1c7361cc793",
+      "repeat": 51,
+      "rmse": 1.029959859040919,
+      "seed": 11645342568875551586,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.25630377594995307,
+        0.364535543365066
+      ],
+      "prediction_sha256": "2da8d0780a4994be8aeea68cf6cab2af46f1f0aee0f079acff8ce2c81c99fd16",
+      "repeat": 52,
+      "rmse": 1.035705756460915,
+      "seed": 13195963990608652575,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24613923523071668,
+        0.41213654374005665
+      ],
+      "prediction_sha256": "b3cabd863b4c726f1a710761bd452a821d4b990883e9e4941c3939e6e49d4737",
+      "repeat": 53,
+      "rmse": 1.0192992879349423,
+      "seed": 10946300421519872516,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23976354218398432,
+        0.4277483887074432
+      ],
+      "prediction_sha256": "a392205744054033dc1ec1ddefe7334df909d3c5059357776773bfea08f62c84",
+      "repeat": 54,
+      "rmse": 1.0178071415752776,
+      "seed": 5452794267745207436,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24557471783787266,
+        0.40710116605589575
+      ],
+      "prediction_sha256": "5f927b6cbeecb15281ae3ec7c71415ade3655ff2e9bf4b899e89127f22f375b8",
+      "repeat": 55,
+      "rmse": 1.0230010527856221,
+      "seed": 10088504747733922414,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24057234847489387,
+        0.39736940154331024
+      ],
+      "prediction_sha256": "3168488424bceb486e0ea6797c5346994a8d6eefbe077846382d169a4a9c90b4",
+      "repeat": 56,
+      "rmse": 1.0355909555187028,
+      "seed": 17574951876419252065,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2535799193228207,
+        0.38400140734707905
+      ],
+      "prediction_sha256": "991456998b6072f35a4ee9518c5b5a2b30f7320108f551a84c7dae57871a7fb5",
+      "repeat": 57,
+      "rmse": 1.0272254912958338,
+      "seed": 10362187384214574708,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24209114615749242,
+        0.40439957423364864
+      ],
+      "prediction_sha256": "8b03e5c5b7f32709389363ee03fb18a539a9b198e3304ef1a118a2986fb47841",
+      "repeat": 58,
+      "rmse": 1.0291091242252395,
+      "seed": 2629454036677506324,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24704981364047293,
+        0.40799732167555025
+      ],
+      "prediction_sha256": "d36ab763b7d5a8eea7b51b25aed05758962b71009641fe40f8b6e30b6f8c9f18",
+      "repeat": 59,
+      "rmse": 1.0206689481035192,
+      "seed": 3449086694459838975,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2342564168174423,
+        0.4245984495981137
+      ],
+      "prediction_sha256": "7749e765fe3c8e8444f33300276c67367502aae5d4dd9476d7caf2184e93d98c",
+      "repeat": 60,
+      "rmse": 1.027088901955579,
+      "seed": 1502279646912041618,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.21964125455639658,
+        0.49340299884238903
+      ],
+      "prediction_sha256": "6e1d4ac91a333cec43eb36f8c0a42cd16a4d90e1af55c2cd0cedd5907bf2f763",
+      "repeat": 61,
+      "rmse": 1.0046834480482405,
+      "seed": 11594522857200768741,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2340675943781259,
+        0.46874521457913143
+      ],
+      "prediction_sha256": "a6e9bff4fea99d69f0d511cf77e52e6b76250a74a69c815b9a0ea846afb78134",
+      "repeat": 62,
+      "rmse": 1.0006039657253052,
+      "seed": 6367213880579991545,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23718119901354276,
+        0.4113404112288697
+      ],
+      "prediction_sha256": "f60f9012d896d74fc5e48c3fe00d100d9d0bf4cfac088b7e0af460442c643288",
+      "repeat": 63,
+      "rmse": 1.0314113637958313,
+      "seed": 2378693130343747960,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.236086166223143,
+        0.42641164379632907
+      ],
+      "prediction_sha256": "1058ef4c75b8facf38bedb930c2b0ce759c5af2e6eaa5ac6b7bfde24dd0ec2f4",
+      "repeat": 64,
+      "rmse": 1.0234377606551444,
+      "seed": 4283143495930988386,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2391515502286553,
+        0.4234777172427377
+      ],
+      "prediction_sha256": "ceda539ca56bc5fb53aa0f242579aaaf0ded7c10dc91a960fa2c04496f69aace",
+      "repeat": 65,
+      "rmse": 1.021187890807301,
+      "seed": 7342121656016306434,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2217856486624666,
+        0.47341706926358157
+      ],
+      "prediction_sha256": "e1d320ad96bce5131ee26a025c6a1153825a83b1447425f76007d88f4742bb3f",
+      "repeat": 66,
+      "rmse": 1.0140360323894373,
+      "seed": 9885304840061427455,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.218192880125169,
+        0.4756760672612327
+      ],
+      "prediction_sha256": "928d384cd5c0e01812a5bbb0cac78f53cc88ebe45bfedd14c3b7bf091b6d4b06",
+      "repeat": 67,
+      "rmse": 1.0179093974342843,
+      "seed": 5976990590532639636,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2433105871342988,
+        0.37902983116989203
+      ],
+      "prediction_sha256": "6b6f902d4d8beb94e91bc9115191b868d1953182d29480d30ada502841cb1997",
+      "repeat": 68,
+      "rmse": 1.0435459581891773,
+      "seed": 18309137799146877388,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23722155802893283,
+        0.41305687206683966
+      ],
+      "prediction_sha256": "86b714952cd98752e2a7d829e26188a8c45e424e74fe2f8e13fdce96af030b3f",
+      "repeat": 69,
+      "rmse": 1.0302664864853857,
+      "seed": 10897159097865367972,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.25677561344261446,
+        0.3675714842785523
+      ],
+      "prediction_sha256": "2d793cf882cbc76e7aac1fa7849c924df50579dd793ad3c7e867abaa287bd50a",
+      "repeat": 70,
+      "rmse": 1.0333120791049177,
+      "seed": 12332940284463637977,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22984438650848005,
+        0.46138987770720913
+      ],
+      "prediction_sha256": "840e7eb98ad9a1a97ac012073d16eac5ab75b2e91d5328969d36809cef48234a",
+      "repeat": 71,
+      "rmse": 1.0102980577523815,
+      "seed": 6572681114382487137,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22508074640156617,
+        0.47080884610004514
+      ],
+      "prediction_sha256": "d6d04beb66ab2d6f25e3e01fbfeaacec876f51b2ec550cc950dcf70760fb6b86",
+      "repeat": 72,
+      "rmse": 1.0109962367189054,
+      "seed": 667051808455862910,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2398634797069136,
+        0.42505273238254604
+      ],
+      "prediction_sha256": "e51a9ae23074ce66b681e54d688d1482968ee8fa6528f12dc5f939e486816ef6",
+      "repeat": 73,
+      "rmse": 1.0193117707185746,
+      "seed": 10580895950784253869,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2410838316573635,
+        0.4364012779686023
+      ],
+      "prediction_sha256": "db9dd0c6b58132ee0086391987e4829d2803e4b3ce483c0e5c8e0b67bdb8ed22",
+      "repeat": 74,
+      "rmse": 1.0110293040387326,
+      "seed": 15143446659392142699,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23954294338856894,
+        0.4420601727881775
+      ],
+      "prediction_sha256": "82ca46969048106381c1cdf707eee3a3875ae065e459eb27cee4a8db0a566771",
+      "repeat": 75,
+      "rmse": 1.0095595731891327,
+      "seed": 18289473961510672431,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24995428919891574,
+        0.3885619204892464
+      ],
+      "prediction_sha256": "a8aa4b67de75fac16aededbd6ef50d55b6ed7560d9c6fdc900b8d012b61d4bc0",
+      "repeat": 76,
+      "rmse": 1.0288240760108112,
+      "seed": 11963276332239444005,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2450902528739898,
+        0.4156948484446422
+      ],
+      "prediction_sha256": "9afde0cabecedff6f10245cb809c59a39ca92fc8296450873138c210a6f7628b",
+      "repeat": 77,
+      "rmse": 1.0184460106024977,
+      "seed": 7458548961003638840,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24809065743503206,
+        0.418127845026977
+      ],
+      "prediction_sha256": "0748c87675b7244c41f2ab1801a4cfda799a218a2086790a2dd6427cff1bf715",
+      "repeat": 78,
+      "rmse": 1.013516366287317,
+      "seed": 521203074323106927,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23878271370842497,
+        0.40209784630498496
+      ],
+      "prediction_sha256": "7a44e86145c803f7684aa1897a1cb17c8c204f4a548abf8b0c0e2a290f989c4a",
+      "repeat": 79,
+      "rmse": 1.0350648360110337,
+      "seed": 16447768081805179233,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2257964106509208,
+        0.4677618015145482
+      ],
+      "prediction_sha256": "49a3fa9a7f2a66d601f3419efdbb1c8341d24a0e50aa11e8c07cc91f0e470aea",
+      "repeat": 80,
+      "rmse": 1.0118847463181604,
+      "seed": 4391412909353657028,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24008683210213475,
+        0.42164489192589777
+      ],
+      "prediction_sha256": "c5df2c2c4ede25bce6e886dec0a3db3b87e17a9260d9c4539470794191b90aa6",
+      "repeat": 81,
+      "rmse": 1.0210987413544605,
+      "seed": 4119104234875670397,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2336296182889616,
+        0.4576376845438046
+      ],
+      "prediction_sha256": "72c5c8743d1e9de754d1feeca20629e95c4dae67259648db660c0bc2f6c6c9c3",
+      "repeat": 82,
+      "rmse": 1.0076533133037227,
+      "seed": 843631199660789304,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22448699223088953,
+        0.46373431916042585
+      ],
+      "prediction_sha256": "7be11414b01a21afdbe909ccafe7e4613581e6449031eebe64bdc7bff4d35599",
+      "repeat": 83,
+      "rmse": 1.016235125556127,
+      "seed": 13427727115406327673,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22676209783031775,
+        0.4676072116009554
+      ],
+      "prediction_sha256": "cd7cc94509ade3115755a98164e94239948f1e8cec82ad04f7ad91bb89d1deb3",
+      "repeat": 84,
+      "rmse": 1.0106526124524062,
+      "seed": 3288420089988652397,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22925009242781558,
+        0.4340445032813354
+      ],
+      "prediction_sha256": "ba83223279123802f5bf9b87c8f403721dfbbf6e472639ab4af398d6a511d29c",
+      "repeat": 85,
+      "rmse": 1.0282189402013204,
+      "seed": 17347490762194175911,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22213001939038088,
+        0.48364267805547184
+      ],
+      "prediction_sha256": "150da5b93b152303dab8bce53e693e5738b4b733a7081c26171158b137e53994",
+      "repeat": 86,
+      "rmse": 1.0071969559496594,
+      "seed": 4151338041873792192,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23516614596841615,
+        0.44277039709721816
+      ],
+      "prediction_sha256": "378d1d7db71a97d0db44e8c2a94d97df8e65f96a024fd1e15143383e49891863",
+      "repeat": 87,
+      "rmse": 1.014610334544105,
+      "seed": 18244713865051782704,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23642560330584053,
+        0.42003110782000086
+      ],
+      "prediction_sha256": "d7bbe699a07d49558c2d625c97dac9745546d1e77d36d27e0765b62364e21dfe",
+      "repeat": 88,
+      "rmse": 1.0269647968894986,
+      "seed": 14588826002268297989,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24582943681765634,
+        0.40647226043908086
+      ],
+      "prediction_sha256": "dc61261f1b67972778313b27ceaf216d4f31086aa872d5c71f2d12d74ad4f3f4",
+      "repeat": 89,
+      "rmse": 1.0230660146314026,
+      "seed": 15766619977845722721,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24719507715012512,
+        0.3987827376775885
+      ],
+      "prediction_sha256": "5d451d3c6ad12552da96b87ba8a3d7d0b6e68300cca882f1b6599ef02f3f5b02",
+      "repeat": 90,
+      "rmse": 1.0260269022706987,
+      "seed": 3939007055402013533,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24934052741149432,
+        0.4214487048670922
+      ],
+      "prediction_sha256": "6d13861571729b65244384f05f1b902985b8b7d63d43c277f6112a001a8f85ff",
+      "repeat": 91,
+      "rmse": 1.0102308160017826,
+      "seed": 816013358350793232,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22748889918757317,
+        0.4690546624277468
+      ],
+      "prediction_sha256": "d97a6b4847e390ecbfff1fd6dcde39e4a2e95e8f77df55a97db5e8199d5f63f8",
+      "repeat": 92,
+      "rmse": 1.008785342371261,
+      "seed": 12454026312507514511,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24244111845782262,
+        0.41279776172460325
+      ],
+      "prediction_sha256": "6b00762dff99f4f3b39549a8c299450cb9dcb43deb90fa21e53585112f93f3b7",
+      "repeat": 93,
+      "rmse": 1.023479526335384,
+      "seed": 12107115066468439783,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2183657595611867,
+        0.4795654642669169
+      ],
+      "prediction_sha256": "b76dc868d8a7ac56b872411f37f51ac558d30352626303caae157910a9cc1303",
+      "repeat": 94,
+      "rmse": 1.0151669088510198,
+      "seed": 13507302010522641116,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.2480901455707098,
+        0.39319366053245397
+      ],
+      "prediction_sha256": "f951458bc50b1f89f19e92cb21920544cc1d3fedbfcf156c57b031be49dda009",
+      "repeat": 95,
+      "rmse": 1.0283114866240937,
+      "seed": 1376103304734000037,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.25249655463687826,
+        0.3554060822185948
+      ],
+      "prediction_sha256": "81d6f4d592e367e0d2221e9213b77ac091afc0beec3962986697c603c344977c",
+      "repeat": 96,
+      "rmse": 1.0461679782144595,
+      "seed": 5900577700658372086,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.23638252002343696,
+        0.43857624693182
+      ],
+      "prediction_sha256": "fbf3b8ccbcd3c2eed8c0996adae434efb70401368ad5730aad76c6bdf945bbde",
+      "repeat": 97,
+      "rmse": 1.0155786014352486,
+      "seed": 10415696552033786633,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.24744518542295085,
+        0.37962678101735664
+      ],
+      "prediction_sha256": "2bc91b439aac41741abb15fd30e1f4b66edf5911d96dafb551e52bca27bd75a6",
+      "repeat": 98,
+      "rmse": 1.037530903006045,
+      "seed": 15742261092705725053,
+      "status": "success"
+    },
+    {
+      "coefficients": [
+        0.22976197908974835,
+        0.44413844614991854
+      ],
+      "prediction_sha256": "82d0f16b6f3fbf8cc6c259ab43d8c6dca5a5c683c415a70472a1932ef4b2462f",
+      "repeat": 99,
+      "rmse": 1.021067922567794,
+      "seed": 6715119932475687740,
+      "status": "success"
+    }
+  ],
+  "protocol": "baf299b7182f26408767e1ff0347c4df63fae3815f633fdbd109c584392c2aa8"
+}

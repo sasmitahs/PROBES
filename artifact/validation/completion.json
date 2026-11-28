@@ -1,0 +1,47 @@
+{
+  "all_cells_attempted": true,
+  "all_cells_have_100_successes": false,
+  "all_cells_agree_within_5_percent": false,
+  "printed_cells": 913,
+  "repetitions_per_setting": 100,
+  "status": {
+    "matches_rounding": 210,
+    "within_5_percent": 605,
+    "disagrees_over_5_percent": 89,
+    "failed_repetitions": 9
+  },
+  "protocol_sha256": "65b7b126b9d6347a2ae83479576ff01cbf67b43f7f1ab02c3eb0205bf2372e3f",
+  "report_source_sha256": "7d0cf5521b4b538f8f728f55bfb5d24c2085512a278036c900c93f13b2ce49b9",
+  "per_table": {
+    "correlated": {
+      "matches_rounding": 65,
+      "within_5_percent": 45,
+      "disagrees_over_5_percent": 10,
+      "failed_repetitions": 4
+    },
+    "covertype": {
+      "within_5_percent": 137,
+      "matches_rounding": 23,
+      "disagrees_over_5_percent": 7,
+      "failed_repetitions": 2
+    },
+    "iid_high": {
+      "matches_rounding": 9,
+      "within_5_percent": 38,
+      "disagrees_over_5_percent": 2,
+      "failed_repetitions": 1
+    },
+    "iid_low": {
+      "within_5_percent": 72,
+      "matches_rounding": 8,
+      "disagrees_over_5_percent": 10
+    },
+    "realworld": {
+      "matches_rounding": 105,
+      "within_5_percent": 313,
+      "disagrees_over_5_percent": 60,
+      "failed_repetitions": 2
+    }
+  },
+  "note": "Fresh deterministic validation seeds. Standard errors describe Monte Carlo variation, not multiple-comparison significance."
+}

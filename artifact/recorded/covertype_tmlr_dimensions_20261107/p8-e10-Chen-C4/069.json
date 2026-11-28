@@ -1,0 +1,77 @@
+{
+  "cell": [
+    8,
+    10,
+    "Chen-C4"
+  ],
+  "checksum": "3694f8fabcc28a438ddc9b0a6088283dc871797f99db636febdd7b72be6d6de9",
+  "data_sha256": "9b0430f1dbdf550fb93ad066f4b406b422c7c258ce6856ded7e492eef8e25dd7",
+  "origin": "imported",
+  "outcome": {
+    "coefficients": [
+      0.4658492153532113,
+      -0.22869939528849134,
+      -0.08131077079099981,
+      0.1567374105486079,
+      0.19690099661619995,
+      0.13600770107617075,
+      0.002996332317876771,
+      0.10232456278082115,
+      -0.011802649605084559
+    ],
+    "prediction_sha256": "c3a4519aef31e8ee34aac67c59402eb2b3cb636e0e36a8b4f934079b4f787d3d",
+    "rmse": 183.99704396682984,
+    "status": "success"
+  },
+  "preprocessing": {
+    "n_test": 25000,
+    "n_train": 100000,
+    "ols_rmse": 182.7530603226784,
+    "selected_indices": [
+      12,
+      22,
+      4,
+      2,
+      10,
+      1,
+      50,
+      18
+    ],
+    "selected_names": [
+      "Wilderness_Area_4",
+      "Soil_Type_10",
+      "Horizontal_Distance_To_Roadways",
+      "Horizontal_Distance_To_Hydrology",
+      "Wilderness_Area_2",
+      "Slope",
+      "Soil_Type_38",
+      "Soil_Type_6"
+    ],
+    "x_max": [
+      1.0,
+      1.0,
+      7079.0,
+      1383.0,
+      1.0,
+      65.0,
+      1.0,
+      1.0
+    ],
+    "x_min": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "y_min": 1871.0,
+    "y_scale": 1978.0
+  },
+  "protocol": "651e101660a52a9e9d61ccdea7a0de89049cc3bfa80643e872cb2d1b26b976ec",
+  "repeat": 69,
+  "seed": 14090605046825551678,
+  "source": "/scratch/shsivaba/chen_sprobes_comparison_c4_c5_20261106/raw/d6_archived-p8-e10/069.json"
+}

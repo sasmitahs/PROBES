@@ -1,0 +1,14 @@
+{
+  "cells": 38,
+  "datasets": 19,
+  "fitted_outcomes": 10000,
+  "independent": "SciPy symmetric solve, direct original-unit test predictions, independent Gaussian CDF equation",
+  "manuscript_final_sha256": "ae7380c389172b3b322d845999416da56190ab2dd196df57fd73af767b3094e6",
+  "manuscript_initial_sha256": "ae7380c389172b3b322d845999416da56190ab2dd196df57fd73af767b3094e6",
+  "repeats": 100,
+  "report_sha256": "834f33fa2cba4a702252506ef39abd9992e3e9bed3c2618fa98ca0e2a8b3b9e8",
+  "source_cell_identity_checks": 12,
+  "status": "passed",
+  "summary_rows": 100,
+  "summary_sha256": "341fcf9a292de48365dc28abde3ae66f9bb88a291a3e96299d15cded11833d19"
+}

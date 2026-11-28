@@ -1,0 +1,39 @@
+{
+  "status": "incomplete",
+  "empirical_table_cells": 913,
+  "records_checked": 8530,
+  "cell_status": {
+    "matches_rounding": 406,
+    "missing_independent_evidence": 360,
+    "within_5_percent": 142,
+    "disagrees_over_5_percent": 5
+  },
+  "historical_summary_only_cells": 153,
+  "note": "Saved-record aggregation, not a fresh rerun. Paper values were not changed.",
+  "per_table": {
+    "correlated": {
+      "matches_rounding": 115,
+      "within_5_percent": 8,
+      "disagrees_over_5_percent": 1
+    },
+    "covertype": {
+      "within_5_percent": 66,
+      "matches_rounding": 100,
+      "disagrees_over_5_percent": 3
+    },
+    "iid_high": {
+      "matches_rounding": 26,
+      "within_5_percent": 24
+    },
+    "iid_low": {
+      "matches_rounding": 47,
+      "within_5_percent": 42,
+      "disagrees_over_5_percent": 1
+    },
+    "realworld": {
+      "matches_rounding": 118,
+      "missing_independent_evidence": 360,
+      "within_5_percent": 2
+    }
+  }
+}

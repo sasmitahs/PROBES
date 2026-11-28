@@ -1,0 +1,19 @@
+{
+  "dataset": "D2",
+  "p": 1,
+  "multiplier": 10000,
+  "epsilon": 1.0,
+  "repeats": 3,
+  "methods": [
+    "OLS",
+    "Ada-P",
+    "AdaSSP",
+    "DPrivLib",
+    "BinAgg",
+    "Chen",
+    "Naive-L",
+    "Naive-G"
+  ],
+  "output": "probes_artifact_2027_2/reports/smoke_D2",
+  "status": "fresh-validation-not-historical-noise-replay"
+}

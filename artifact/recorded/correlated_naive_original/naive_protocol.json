@@ -1,0 +1,33 @@
+{
+  "dimensions": [
+    4,
+    5,
+    6,
+    8,
+    12,
+    15,
+    20,
+    24
+  ],
+  "epsilons": [
+    1,
+    10
+  ],
+  "attempts": 100,
+  "n_train": "8000*p",
+  "n_test": "2000*p",
+  "generator": "Table 8 supplied correlated generator",
+  "split_seed": "42+p",
+  "method": "evaluate.split_laplace regularized scalar workload",
+  "metric": "mean per-fit unclipped test RMSE",
+  "seed_rule": "SHA256(naive-correlated-v1|p|epsilon|repeat) first 8 bytes big endian",
+  "sources": {
+    "/home/shsivaba/projects_dpmacadam/copilot/results/probes_popets_revision_20261102/tools/table_metrics_consistent_20261107.py": "f78d0afd44e5c39742c200062a1693f6a2940277ead237e95368b00ba1b7c7ea",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_sprobes_comparison_c4_c5_20261106/data.py": "961eb87bd3be020bef64fddebd43fa25c0cb717a9447d9440721f398c5389eba",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/probes_popets_revision_20261102/evaluate.py": "a7ee055e39946c0950ebf63dcae4ab38520beb45c62f05e5cd6639e0f16b2a55",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/probes_popets_revision_20261102/mechanism.py": "d5076b626fddf0ee3b2a8b7474e6c11d1902ad4f2963a05647d1244b3928eb02",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/covertype_naive_split_20261107/run_study.py": "7d0e0bfba46a1a382253a0b2ad4aab955f3ec5b51ef411bb642f3fbe72c87ef9",
+    "/home/shsivaba/projects_dpmacadam/2026-07-27_probes/probes_correlated_synthetic_eval.py": "358b1f6e3ee09522ce3575295b935c0c4abe23ec3456e8c20f3c103d33cb56ac",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_realworld_20261105/prepare.py": "2f6efe6650a6c70512b01826ca9f91598521be2b56d425f759f800b066b5258c"
+  }
+}

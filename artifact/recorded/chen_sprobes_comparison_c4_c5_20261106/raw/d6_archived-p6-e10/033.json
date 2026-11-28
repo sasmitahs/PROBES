@@ -1,0 +1,69 @@
+{
+  "cell": [
+    "d6_archived",
+    6,
+    10
+  ],
+  "checksum": "e082cf7ef19f6cf2b162698127f5da23ae17e5646bbf9924be4dcaf0c7771945",
+  "data_sha256": "6d35b697038925f0b63cd10de1e8524bbe310e4dba0f26ed7b672ffbc629cc40",
+  "info": {
+    "n_test": 25000,
+    "n_train": 100000,
+    "selected_indices": [
+      12,
+      22,
+      4,
+      2,
+      10,
+      1
+    ],
+    "selected_names": [
+      "Wilderness_Area_4",
+      "Soil_Type_10",
+      "Horizontal_Distance_To_Roadways",
+      "Horizontal_Distance_To_Hydrology",
+      "Wilderness_Area_2",
+      "Slope"
+    ],
+    "y_min": 1871.0,
+    "y_scale": 1978.0
+  },
+  "ols_rmse": 187.49561587680353,
+  "outcomes": {
+    "4": {
+      "coefficients": [
+        0.471395103383233,
+        -0.2413301283986895,
+        -0.07780369976031154,
+        0.1633045616126431,
+        0.19797160037774486,
+        0.13990252782317178,
+        -0.01391690694131156
+      ],
+      "prediction_sha256": "5c241d55dbda12bc7aa03cffdd952b6cd2e75174d6cdb4edb4f2d8af6ac0b4f7",
+      "rmse": 187.97183891415094,
+      "status": "success"
+    },
+    "5": {
+      "coefficients": [
+        0.4701291147853726,
+        -0.23675584088866186,
+        -0.07763189435746852,
+        0.16352989198724954,
+        0.19599832561271927,
+        0.1372009670621615,
+        -0.011595205958810355
+      ],
+      "prediction_sha256": "289dca97c36bdd5c849aad34219094204b07f17d4d7f8b96014d377ace0bb082",
+      "rmse": 188.2249959968558,
+      "status": "success"
+    }
+  },
+  "protocol": "b41a7a22cc9ddd297f158c0a778f7b1621ef17e9d5800234530a9b5ef9983721",
+  "repeat": 33,
+  "seed": 6889536873954080248,
+  "sources": {
+    "4": "reused audited archived-D6 cell",
+    "5": "reused audited archived-D6 cell"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "attempts": 1200,
+  "completed_utc": "2026-11-07T13:58:40.244256+00:00",
+  "concurrent_metadata_only": {
+    "/home/shsivaba/projects_dpmacadam/copilot/results/probes_popets_revision_20261102/REVISION_CHANGE_LEDGER.md": "d1ebe05cb5529b45bd4ee63dca65dde0e4a2aad4d9832e0beec3ef9df9921ec8",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/probes_popets_revision_20261102/manuscript/main.pdf": "0b480959c1fdc7a0f2f1f47856290eca91d9f6eadf6342e058eadc37f894697f",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/probes_popets_revision_20261102/manuscript/main.tex": "2fd26c893b9cd3171ef8557f033cbf0a1bf05bc017efcfab7d9eadc6d43f0b13"
+  },
+  "failures": 0,
+  "hashes": {
+    "RESULTS.md": "3918d2f8e328e15b81310441303dab9e5417888aea63d0c490d429e42d01f01a",
+    "audit.json": "e31dedc8386d63e6099c26428116655be1f1403221a69522eb26c911b5a74016",
+    "cells.csv": "afcd7fb67c47ec73cf0f6c9606a98986c36a6a36442c8ce8a24485f881732563",
+    "execution/provenance.json": "a5a7e95475e54a6de3ec4a40539323000335fe54104036be50b9c4cc7cffdb3c",
+    "execution/runtime.json": "74904f1d2e60f4458aad4d24aedd6ba1bc1b26516ea991b7a778466e411be734",
+    "preflight.json": "0245b1534a7ec129ec7433b738f131332da1097a5c37026b66e824fa085920ea",
+    "protocol.json": "8a3af3771bc1430d77f346b4b732798a0d8132a6d58231063132c37210b3a743"
+  },
+  "imported_fits": 300,
+  "new_fits": 900,
+  "scientific_hashes_unchanged": true,
+  "slurm_job": "674252",
+  "status": "completed_and_independently_verified",
+  "successes": 1200
+}

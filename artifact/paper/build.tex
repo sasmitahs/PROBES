@@ -1,0 +1,4 @@
+% Keep the supplied main.tex byte-identical; permit paragraphs inside DIFadd.
+\AtBeginDocument{%
+  \long\def\DIFadd#1{\texorpdfstring{{\color{black}#1}}{#1}}}
+\input{main.tex}

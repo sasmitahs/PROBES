@@ -1,0 +1,187 @@
+{
+  "case": {
+    "index": 4,
+    "table": "correlated",
+    "dataset": "correlated",
+    "p": 6,
+    "multiplier": 10000,
+    "epsilon": 1.0,
+    "methods": [
+      "OLS",
+      "Ada-P",
+      "S-P",
+      "DPrivLib",
+      "BinAgg",
+      "AdaSSP",
+      "Chen",
+      "Naive-L",
+      "Naive-G"
+    ],
+    "targets": [
+      {
+        "table": "correlated",
+        "dataset": "correlated",
+        "p": 6,
+        "epsilon": 1.0,
+        "multiplier": 10000,
+        "method": "Ada-P",
+        "printed": "0.0301",
+        "decimal_places": 4
+      },
+      {
+        "table": "correlated",
+        "dataset": "correlated",
+        "p": 6,
+        "epsilon": 1.0,
+        "multiplier": 10000,
+        "method": "S-P",
+        "printed": "0.0305",
+        "decimal_places": 4
+      },
+      {
+        "table": "correlated",
+        "dataset": "correlated",
+        "p": 6,
+        "epsilon": 1.0,
+        "multiplier": 10000,
+        "method": "DPrivLib",
+        "printed": "0.4455",
+        "decimal_places": 4
+      },
+      {
+        "table": "correlated",
+        "dataset": "correlated",
+        "p": 6,
+        "epsilon": 1.0,
+        "multiplier": 10000,
+        "method": "BinAgg",
+        "printed": "0.0329",
+        "decimal_places": 4
+      },
+      {
+        "table": "correlated",
+        "dataset": "correlated",
+        "p": 6,
+        "epsilon": 1.0,
+        "multiplier": 10000,
+        "method": "AdaSSP",
+        "printed": "0.0322",
+        "decimal_places": 4
+      },
+      {
+        "table": "correlated",
+        "dataset": "correlated",
+        "p": 6,
+        "epsilon": 1.0,
+        "multiplier": 10000,
+        "method": "Chen",
+        "printed": "0.0378",
+        "decimal_places": 4
+      },
+      {
+        "table": "correlated",
+        "dataset": "correlated",
+        "p": 6,
+        "epsilon": 1.0,
+        "multiplier": 10000,
+        "method": "Naive-L",
+        "printed": "0.0329",
+        "decimal_places": 4
+      },
+      {
+        "table": "correlated",
+        "dataset": "correlated",
+        "p": 6,
+        "epsilon": 1.0,
+        "multiplier": 10000,
+        "method": "Naive-G",
+        "printed": "0.0318",
+        "decimal_places": 4
+      }
+    ]
+  },
+  "protocol": "65b7b126b9d6347a2ae83479576ff01cbf67b43f7f1ab02c3eb0205bf2372e3f",
+  "methods": {
+    "OLS": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.0008985980556889135,
+      "mean_rmse": 0.029976625155092317,
+      "sd_mse": 0.0,
+      "sd_rmse": 0.0
+    },
+    "Ada-P": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.0009065176310834575,
+      "mean_rmse": 0.030108027389601593,
+      "sd_mse": 9.530377565371781e-06,
+      "sd_rmse": 0.0001567272302598952
+    },
+    "S-P": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.0009249087437357284,
+      "mean_rmse": 0.030403132457128806,
+      "sd_mse": 4.9164910512730376e-05,
+      "sd_rmse": 0.0007509458883848578
+    },
+    "DPrivLib": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 7416.501932928755,
+      "mean_rmse": 11.285166235304557,
+      "sd_mse": 64094.912498106954,
+      "sd_rmse": 85.80661223355867
+    },
+    "BinAgg": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.0011274575349507652,
+      "mean_rmse": 0.033478756279287335,
+      "sd_mse": 0.0001845971977366406,
+      "sd_rmse": 0.0025879309903769424
+    },
+    "AdaSSP": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.0010275098248246667,
+      "mean_rmse": 0.03204533612871516,
+      "sd_mse": 5.0708915721159676e-05,
+      "sd_rmse": 0.0007825477829859821
+    },
+    "Chen": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.0014359991400245044,
+      "mean_rmse": 0.03789016242666142,
+      "sd_mse": 4.408920159981969e-05,
+      "sd_rmse": 0.0005814743588672211
+    },
+    "Naive-L": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.0010792855888043836,
+      "mean_rmse": 0.03263194149673215,
+      "sd_mse": 0.0003168965798687797,
+      "sd_rmse": 0.003819405918984466
+    },
+    "Naive-G": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.0009791778495577823,
+      "mean_rmse": 0.03126604802092992,
+      "sd_mse": 8.286556184556396e-05,
+      "sd_rmse": 0.0012760777622225056
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "external_loader_sha256": "290459a0924370d096de53ba35b5cab62a92dbca7958c6957114dc982d459a50",
+  "features": 53,
+  "id": "D6",
+  "loader_kwargs": {
+    "csv_path": "/home/shsivaba/projects_dpmacadam/copilot/probes_artifact_2027_2/datasets/sources/covtype.data.gz",
+    "n_train": 100000,
+    "random_state": 42
+  },
+  "name": "Covertype",
+  "preprocessing": [
+    {
+      "matches_published_rounding": null,
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 220.41511547523942,
+      "p": 1,
+      "published_ols": null,
+      "selected_indices": [
+        12
+      ],
+      "selected_names": [
+        "Wilderness_Area_4"
+      ],
+      "x_max": [
+        1.0
+      ],
+      "x_min": [
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    {
+      "matches_published_rounding": null,
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 216.2933563920955,
+      "p": 2,
+      "published_ols": null,
+      "selected_indices": [
+        12,
+        22
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10"
+      ],
+      "x_max": [
+        1.0,
+        1.0
+      ],
+      "x_min": [
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    {
+      "matches_published_rounding": null,
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 209.11139067028617,
+      "p": 3,
+      "published_ols": null,
+      "selected_indices": [
+        12,
+        22,
+        4
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    {
+      "matches_published_rounding": null,
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 198.62185445380527,
+      "p": 4,
+      "published_ols": null,
+      "selected_indices": [
+        12,
+        22,
+        4,
+        2
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Hydrology"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0,
+        1383.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    {
+      "matches_published_rounding": null,
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 187.7101992435874,
+      "p": 5,
+      "published_ols": null,
+      "selected_indices": [
+        12,
+        22,
+        4,
+        2,
+        10
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Hydrology",
+        "Wilderness_Area_2"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0,
+        1383.0,
+        1.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    },
+    {
+      "matches_published_rounding": null,
+      "n_test": 25000,
+      "n_train": 100000,
+      "ols_rmse": 187.49561587680353,
+      "p": 6,
+      "published_ols": null,
+      "selected_indices": [
+        12,
+        22,
+        4,
+        2,
+        10,
+        1
+      ],
+      "selected_names": [
+        "Wilderness_Area_4",
+        "Soil_Type_10",
+        "Horizontal_Distance_To_Roadways",
+        "Horizontal_Distance_To_Hydrology",
+        "Wilderness_Area_2",
+        "Slope"
+      ],
+      "x_max": [
+        1.0,
+        1.0,
+        7079.0,
+        1383.0,
+        1.0,
+        65.0
+      ],
+      "x_min": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "y_min": 1871.0,
+      "y_scale": 1978.0
+    }
+  ],
+  "rows": 125000,
+  "snapshot_sha256": "5046c3701ea2e3b6c5a675f45afab58635de5858a845251f97c512c525140890",
+  "source_sha256": "614360d0257557dd1792834a85a1cdebfadc3c4f30b011d56afee7ffb5b15771"
+}

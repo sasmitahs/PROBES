@@ -1,0 +1,70 @@
+{
+  "cell": [
+    "correlated",
+    6,
+    10
+  ],
+  "checksum": "d97df6571dbae6d0b22f10fb5c7c8984f86a63386c59a013661c105aa84bb572",
+  "data_sha256": "7f7bd522e669acdbd5dcc64f9cbe1335a5f184cbf67aea152dca9d1ba847c9db",
+  "info": {
+    "data_seed": 60042,
+    "n_test": 12000,
+    "n_train": 48000,
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "selected_names": [
+      "x1",
+      "x2",
+      "x3",
+      "x4",
+      "x5",
+      "x6"
+    ],
+    "y_min": 0.23876036866162273,
+    "y_scale": 0.5256387027433691
+  },
+  "ols_rmse": 0.029976625155092317,
+  "outcomes": {
+    "4": {
+      "coefficients": [
+        -0.02940826384267593,
+        0.16770079593982207,
+        0.16556218646501855,
+        0.1685416686272311,
+        0.1790224988929059,
+        0.18021701710775093,
+        0.178567833404033
+      ],
+      "prediction_sha256": "c9e9fa7a3f37ede9aaa1ae880cff2fdeffd0fe42e2891baa9a6c2ccff1212c4c",
+      "rmse": 0.030415935909674306,
+      "status": "success"
+    },
+    "5": {
+      "coefficients": [
+        -0.021152097999389552,
+        0.16417185438325382,
+        0.16145741681731682,
+        0.16377822734389533,
+        0.17667707525922238,
+        0.17788193474652345,
+        0.17622960501457002
+      ],
+      "prediction_sha256": "d6b0cb710a6170fa66ca5a4eb42552cff2007b7dcac9ab08b61c3d8d5ce349c7",
+      "rmse": 0.03063286011337967,
+      "status": "success"
+    }
+  },
+  "protocol": "b41a7a22cc9ddd297f158c0a778f7b1621ef17e9d5800234530a9b5ef9983721",
+  "repeat": 70,
+  "seed": 14153432723758007502,
+  "sources": {
+    "4": "new Chen fit",
+    "5": "new Chen fit"
+  }
+}

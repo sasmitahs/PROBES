@@ -1,0 +1,248 @@
+[
+  {
+    "p": 6,
+    "cells": [
+      {
+        "value": "0.901",
+        "source": "new"
+      },
+      {
+        "value": "0.905",
+        "source": "TMLR"
+      },
+      {
+        "value": "0.911",
+        "source": "TMLR"
+      },
+      {
+        "value": "0.918",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.050",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.000",
+        "source": "TMLR"
+      },
+      {
+        "value": "2.464",
+        "source": "new"
+      },
+      {
+        "value": "1.011",
+        "source": "new"
+      },
+      {
+        "value": "0.949",
+        "source": "new"
+      }
+    ]
+  },
+  {
+    "p": 8,
+    "cells": [
+      {
+        "value": "0.902",
+        "source": "new"
+      },
+      {
+        "value": "0.929",
+        "source": "TMLR"
+      },
+      {
+        "value": "0.923",
+        "source": "TMLR"
+      },
+      {
+        "value": "0.933",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.090",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.000",
+        "source": "TMLR"
+      },
+      {
+        "value": "2.314",
+        "source": "new"
+      },
+      {
+        "value": "1.080",
+        "source": "new"
+      },
+      {
+        "value": "0.956",
+        "source": "new"
+      }
+    ]
+  },
+  {
+    "p": 12,
+    "cells": [
+      {
+        "value": "0.901",
+        "source": "new"
+      },
+      {
+        "value": "---",
+        "source": "unavailable"
+      },
+      {
+        "value": "0.954",
+        "source": "TMLR"
+      },
+      {
+        "value": "0.981",
+        "source": "TMLR"
+      },
+      {
+        "value": "3.570",
+        "source": "TMLR"
+      },
+      {
+        "value": "0.998",
+        "source": "TMLR"
+      },
+      {
+        "value": "2.230",
+        "source": "new"
+      },
+      {
+        "value": "1.305",
+        "source": "new"
+      },
+      {
+        "value": "0.974",
+        "source": "new"
+      }
+    ]
+  },
+  {
+    "p": 15,
+    "cells": [
+      {
+        "value": "0.899",
+        "source": "new"
+      },
+      {
+        "value": "---",
+        "source": "unavailable"
+      },
+      {
+        "value": "0.947",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.030",
+        "source": "TMLR"
+      },
+      {
+        "value": "6.080",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.010",
+        "source": "TMLR"
+      },
+      {
+        "value": "2.165",
+        "source": "new"
+      },
+      {
+        "value": "1.573",
+        "source": "new"
+      },
+      {
+        "value": "0.985",
+        "source": "new"
+      }
+    ]
+  },
+  {
+    "p": 20,
+    "cells": [
+      {
+        "value": "0.900",
+        "source": "new"
+      },
+      {
+        "value": "---",
+        "source": "unavailable"
+      },
+      {
+        "value": "0.988",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.190",
+        "source": "TMLR"
+      },
+      {
+        "value": "8.840",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.040",
+        "source": "TMLR"
+      },
+      {
+        "value": "2.136",
+        "source": "new"
+      },
+      {
+        "value": "2.470",
+        "source": "new"
+      },
+      {
+        "value": "1.012",
+        "source": "new"
+      }
+    ]
+  },
+  {
+    "p": 24,
+    "cells": [
+      {
+        "value": "0.899",
+        "source": "new"
+      },
+      {
+        "value": "---",
+        "source": "unavailable"
+      },
+      {
+        "value": "1.040",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.380",
+        "source": "TMLR"
+      },
+      {
+        "value": "9.270",
+        "source": "TMLR"
+      },
+      {
+        "value": "1.060",
+        "source": "TMLR"
+      },
+      {
+        "value": "2.102",
+        "source": "new"
+      },
+      {
+        "value": "3.711",
+        "source": "new"
+      },
+      {
+        "value": "1.029",
+        "source": "new"
+      }
+    ]
+  }
+]

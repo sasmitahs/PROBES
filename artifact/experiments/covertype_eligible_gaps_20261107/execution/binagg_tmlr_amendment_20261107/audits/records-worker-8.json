@@ -1,0 +1,13 @@
+{
+  "audit_source_sha256": "fd75dbd51179d220e20b430d2db4a3b51996ba62c253a0062811c498eb3be7a6",
+  "checked": 160,
+  "exact_numerical_replays": 160,
+  "independent_metric_checks": 160,
+  "independent_naive_solves": 48,
+  "maximum_coefficient_error": 5.10702591327572e-14,
+  "maximum_metric_error": 8.0,
+  "protocol_sha256": "508d0ff3f405b34e03434664dde907d70ec0d14d201f81939db431cdc48caf33",
+  "status": "passed",
+  "timeout_record_checks": 0,
+  "worker": 8
+}

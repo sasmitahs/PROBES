@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "mode": "all-predictions",
+  "counts": {
+    "chen_iid_predictions": 1800,
+    "chen_fits_replayed": 228,
+    "iid_high_predictions": 5100,
+    "chen_realworld_predictions": 9000,
+    "joint_release_predictions": 10000
+  },
+  "seconds": 125.13185346033424,
+  "note": "All listed predictions recomputed on regenerated test data. Only counted Chen fits rerun; not a full fresh benchmark."
+}

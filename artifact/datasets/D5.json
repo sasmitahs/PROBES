@@ -1,0 +1,208 @@
+{
+  "external_loader_sha256": "290459a0924370d096de53ba35b5cab62a92dbca7958c6957114dc982d459a50",
+  "features": 90,
+  "id": "D5",
+  "loader_kwargs": {
+    "csv_path": "/home/shsivaba/projects_dpmacadam/copilot/probes_artifact_2027_2/datasets/sources/yearpredictionmsd.zip",
+    "n_train": 50000,
+    "random_state": 42
+  },
+  "name": "YearMSD",
+  "preprocessing": [
+    {
+      "matches_published_rounding": true,
+      "n_test": 12500,
+      "n_train": 50000,
+      "ols_rmse": 10.507067413178325,
+      "p": 1,
+      "published_ols": 10.507,
+      "selected_indices": [
+        0
+      ],
+      "selected_names": [
+        "timbre_0"
+      ],
+      "x_max": [
+        61.08141
+      ],
+      "x_min": [
+        1.749
+      ],
+      "y_min": 1925.0,
+      "y_scale": 85.0
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 12500,
+      "n_train": 50000,
+      "ols_rmse": 10.425516041243817,
+      "p": 2,
+      "published_ols": 10.426,
+      "selected_indices": [
+        0,
+        5
+      ],
+      "selected_names": [
+        "timbre_0",
+        "timbre_5"
+      ],
+      "x_max": [
+        61.08141,
+        83.26873
+      ],
+      "x_min": [
+        1.749,
+        -72.30399
+      ],
+      "y_min": 1925.0,
+      "y_scale": 85.0
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 12500,
+      "n_train": 50000,
+      "ols_rmse": 10.230416230924627,
+      "p": 3,
+      "published_ols": 10.23,
+      "selected_indices": [
+        0,
+        5,
+        2
+      ],
+      "selected_names": [
+        "timbre_0",
+        "timbre_5",
+        "timbre_2"
+      ],
+      "x_max": [
+        61.08141,
+        83.26873,
+        281.15389
+      ],
+      "x_min": [
+        1.749,
+        -72.30399,
+        -257.08
+      ],
+      "y_min": 1925.0,
+      "y_scale": 85.0
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 12500,
+      "n_train": 50000,
+      "ols_rmse": 10.230555462007304,
+      "p": 4,
+      "published_ols": 10.231,
+      "selected_indices": [
+        0,
+        5,
+        2,
+        62
+      ],
+      "selected_names": [
+        "timbre_0",
+        "timbre_5",
+        "timbre_2",
+        "timbre_62"
+      ],
+      "x_max": [
+        61.08141,
+        83.26873,
+        281.15389,
+        456.92603
+      ],
+      "x_min": [
+        1.749,
+        -72.30399,
+        -257.08,
+        -308.04765
+      ],
+      "y_min": 1925.0,
+      "y_scale": 85.0
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 12500,
+      "n_train": 50000,
+      "ols_rmse": 10.210331520471183,
+      "p": 5,
+      "published_ols": 10.21,
+      "selected_indices": [
+        0,
+        5,
+        2,
+        62,
+        39
+      ],
+      "selected_names": [
+        "timbre_0",
+        "timbre_5",
+        "timbre_2",
+        "timbre_62",
+        "timbre_39"
+      ],
+      "x_max": [
+        61.08141,
+        83.26873,
+        281.15389,
+        456.92603,
+        4771.50294
+      ],
+      "x_min": [
+        1.749,
+        -72.30399,
+        -257.08,
+        -308.04765,
+        -4342.10506
+      ],
+      "y_min": 1925.0,
+      "y_scale": 85.0
+    },
+    {
+      "matches_published_rounding": true,
+      "n_test": 12500,
+      "n_train": 50000,
+      "ols_rmse": 10.206206955715677,
+      "p": 6,
+      "published_ols": 10.206,
+      "selected_indices": [
+        0,
+        5,
+        2,
+        62,
+        39,
+        6
+      ],
+      "selected_names": [
+        "timbre_0",
+        "timbre_5",
+        "timbre_2",
+        "timbre_62",
+        "timbre_39",
+        "timbre_6"
+      ],
+      "x_max": [
+        61.08141,
+        83.26873,
+        281.15389,
+        456.92603,
+        4771.50294,
+        140.5584
+      ],
+      "x_min": [
+        1.749,
+        -72.30399,
+        -257.08,
+        -308.04765,
+        -4342.10506,
+        -188.214
+      ],
+      "y_min": 1925.0,
+      "y_scale": 85.0
+    }
+  ],
+  "rows": 62500,
+  "snapshot_sha256": "6a17754b592b40d55aae4b9a89292424cc3ccd0a6e5bc4ac952c93690066cb2b",
+  "source_sha256": "06f801af323bb7798e800583acce4ea1ed2697ac12c23f4424aea0a7a3d09e11"
+}

@@ -1,0 +1,137 @@
+{
+  "cells": [
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      10
+    ]
+  ],
+  "constant": 4,
+  "data": "fixed per p; total n10000p; source seed42+10000p; split seed42+p; train-only affine normalization",
+  "failures": "retain all 100 attempts; no retry, reseeding, PSD repair or success-only mean",
+  "metric": "mean per-fit RMSE in original target units; separate sqrt(meanMSE)",
+  "noise": "unchanged prior correlated SHA256 seed, common across epsilon",
+  "privacy": "nominal approximate replace-one; empirical preprocessing not end-to-end private; epsilon10 extension",
+  "repeats": 100,
+  "runtime": {
+    "executable": "/home/shsivaba/projects_dpmacadam/copilot/results/probes_baseline_replication_20261103/.venv/bin/python",
+    "numpy": "2.2.6",
+    "python": "3.11.13 (main, Oct  7 2025, 15:34:32) [Clang 20.1.4 ]",
+    "scipy": "1.15.3",
+    "sklearn": "1.6.1"
+  },
+  "schema": 1,
+  "settings": {
+    "correlated-p4-e1-c4": {
+      "analytic_extension": false,
+      "beta": 9.765625e-10,
+      "bound": 2.23606797749979,
+      "confidence_delta": 0.05,
+      "constant": 4,
+      "dimension": 5,
+      "epochs": 4,
+      "epsilon": 1,
+      "features": 4,
+      "first_half": 16000,
+      "gamma": 12.281538351691298,
+      "regression_samples": 16000,
+      "regularization": 0.005590169943749474,
+      "rule": "appendix_c1",
+      "samples": 32000,
+      "sigma": 18.617528555826258,
+      "spectral_batch": 4000,
+      "unused_first_half": 0
+    },
+    "correlated-p4-e10-c4": {
+      "analytic_extension": true,
+      "beta": 9.765625e-10,
+      "bound": 2.23606797749979,
+      "confidence_delta": 0.05,
+      "constant": 4,
+      "dimension": 5,
+      "epochs": 4,
+      "epsilon": 10,
+      "features": 4,
+      "first_half": 16000,
+      "gamma": 2.0210594927908545,
+      "regression_samples": 16000,
+      "regularization": 0.005590169943749474,
+      "rule": "appendix_c1",
+      "samples": 32000,
+      "sigma": 1.8685123245045148,
+      "spectral_batch": 4000,
+      "unused_first_half": 0
+    },
+    "correlated-p5-e1-c4": {
+      "analytic_extension": false,
+      "beta": 6.25e-10,
+      "bound": 2.449489742783178,
+      "confidence_delta": 0.05,
+      "constant": 4,
+      "dimension": 6,
+      "epochs": 4,
+      "epsilon": 1,
+      "features": 5,
+      "first_half": 20000,
+      "gamma": 12.734330163846169,
+      "regression_samples": 20000,
+      "regularization": 0.005,
+      "rule": "appendix_c1",
+      "samples": 40000,
+      "sigma": 18.808321646788713,
+      "spectral_batch": 5000,
+      "unused_first_half": 0
+    },
+    "correlated-p5-e10-c4": {
+      "analytic_extension": true,
+      "beta": 6.25e-10,
+      "bound": 2.449489742783178,
+      "confidence_delta": 0.05,
+      "constant": 4,
+      "dimension": 6,
+      "epochs": 4,
+      "epsilon": 10,
+      "features": 5,
+      "first_half": 20000,
+      "gamma": 2.049879861501354,
+      "regression_samples": 20000,
+      "regularization": 0.005,
+      "rule": "appendix_c1",
+      "samples": 40000,
+      "sigma": 1.8865627924938515,
+      "spectral_batch": 5000,
+      "unused_first_half": 0
+    }
+  },
+  "sources": {
+    "/home/shsivaba/projects_dpmacadam/2026-07-27_probes/probes_correlated_synthetic_eval.py": "358b1f6e3ee09522ce3575295b935c0c4abe23ec3456e8c20f3c103d33cb56ac",
+    "/home/shsivaba/projects_dpmacadam/2026-07-27_probes/probes_realworld_eval.py": "290459a0924370d096de53ba35b5cab62a92dbca7958c6957114dc982d459a50",
+    "/home/shsivaba/projects_dpmacadam/2026-07-27_probes/results/correlated_synthetic_paper_format.csv": "d3796103262e48286c17b083e5e53c511b49ed191f8d597e931a3443e5e3d5e2",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_correlated_missing_c4_20261107/DESIGN.md": "90b3ae9e61849edc5eb45f42774ce36e8c4f280ca158d77da3dff9b61eb8c902",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_correlated_missing_c4_20261107/experiment.py": "e4e4fb5d50944b7f07179b65de0fdf09ef0d8627b899498059cd5fea2bf605c2",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_correlated_missing_c4_20261107/run.sbatch": "1d61f735d025061061c4c1390155b7454e4db8533917e00c9eedb1b0d1ec60e3",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_correlated_missing_c4_20261107/test_experiment.py": "e2d639ee12b27ef447d9ebb24c2bd8f77bd7e6798c43f3739a0d4b94e5cfb897",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_information_weighted_p3_20261104/algorithm.py": "b26b1b220a0d29a5de27fdd18f4d3b0d860177742de3e020d33a7b29d0e8c243",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_realworld_20261105/engine.py": "c69eb0a496d4dd4cabdd7f2733dbd8a149311d3d2899570525012482ba2eb975",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_realworld_20261105/prepare.py": "2f6efe6650a6c70512b01826ca9f91598521be2b56d425f759f800b066b5258c",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_realworld_20261105/protocol.json": "cff2316448621884d071a127ded8547f118b228e3c536c597c2f158195f45f8c",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_realworld_20261105/run.py": "a0f4b38e8fad806dbc50ccb169af5dd44a3e7d10a499893aa3bf02eefe1f68b6",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_realworld_20261105/verify.py": "587042eb503ffb21aa93cef2c6f08eadbaa9309a4041655dd390116cb94695b6",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_sprobes_comparison_c4_c5_20261106/data.py": "961eb87bd3be020bef64fddebd43fa25c0cb717a9447d9440721f398c5389eba",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/chen_sprobes_comparison_c4_c5_20261106/protocol.json": "b0b38f0fca734c1c4dc6b8ce438dc16681877c3ba26e2caf7c63d097a9d20fda",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/probes_baseline_replication_20261103/supplied/PROBES/experiments/synthetic_common.py": "c174b3b7ffb7a76ca2c580f1156c251068df4937116edbb3a8b27d74c14e8d1d",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/probes_baseline_replication_20261103/supplied/PROBES/utils/normalization.py": "11a7ed53b7ebe8075525b6531f492c0bbc150b34ec41a7b54aec97fa227f6814",
+    "/home/shsivaba/projects_dpmacadam/copilot/results/probes_baseline_replication_20261103/supplied/PROBES/utils/synthetic.py": "e3aecd808ef2c445fe89d445be4f8fe16493ff618e9e6f835d267a9534fa88cd"
+  }
+}

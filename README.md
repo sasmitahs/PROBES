@@ -4,6 +4,20 @@
 
 Reference implementation of PROBES, Ada-PROBES, S-PROBES, and baseline methods for differentially private ordinary least squares.
 
+## PoPETs 2027.2 artifact validation
+
+The [artifact candidate](artifact/README.md) contains all six benchmark
+dataset snapshots, recovered Chen code, portable reproduction commands,
+and saved evidence. The latest [913-cell fresh validation](artifact/validation/every_cell.csv)
+has 100 attempts per setting: 815 cells agree within 5%, 89 disagree by
+more than 5%, and nine contain failed/timed-out fits.
+
+**Every cell has at least 25 successful repetitions.** This meets the
+one-success execution criterion, but does not establish complete numerical
+reproduction. Read the [difference diagnosis](artifact/validation/DIAGNOSIS.md)
+and [publication status](artifact/PUBLICATION_STATUS.md). No paper number
+was changed or failed seed discarded.
+
 ## Repository layout
 
 ```

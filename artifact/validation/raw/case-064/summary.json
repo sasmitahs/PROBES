@@ -1,0 +1,127 @@
+{
+  "case": {
+    "index": 64,
+    "table": "realworld",
+    "dataset": "D1",
+    "p": 1,
+    "multiplier": 0,
+    "epsilon": 10.0,
+    "methods": [
+      "OLS",
+      "Ada-P",
+      "DPrivLib",
+      "AdaSSP",
+      "BinAgg",
+      "Chen"
+    ],
+    "targets": [
+      {
+        "table": "realworld",
+        "dataset": "D1",
+        "p": 1,
+        "epsilon": 10.0,
+        "multiplier": 0,
+        "method": "Ada-P",
+        "printed": "0.842",
+        "decimal_places": 3
+      },
+      {
+        "table": "realworld",
+        "dataset": "D1",
+        "p": 1,
+        "epsilon": 10.0,
+        "multiplier": 0,
+        "method": "DPrivLib",
+        "printed": "0.842",
+        "decimal_places": 3
+      },
+      {
+        "table": "realworld",
+        "dataset": "D1",
+        "p": 1,
+        "epsilon": 10.0,
+        "multiplier": 0,
+        "method": "AdaSSP",
+        "printed": "0.842",
+        "decimal_places": 3
+      },
+      {
+        "table": "realworld",
+        "dataset": "D1",
+        "p": 1,
+        "epsilon": 10.0,
+        "multiplier": 0,
+        "method": "BinAgg",
+        "printed": "0.842",
+        "decimal_places": 3
+      },
+      {
+        "table": "realworld",
+        "dataset": "D1",
+        "p": 1,
+        "epsilon": 10.0,
+        "multiplier": 0,
+        "method": "Chen",
+        "printed": "0.849",
+        "decimal_places": 3
+      }
+    ]
+  },
+  "protocol": "65b7b126b9d6347a2ae83479576ff01cbf67b43f7f1ab02c3eb0205bf2372e3f",
+  "methods": {
+    "OLS": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.7091157771765549,
+      "mean_rmse": 0.8420901241414455,
+      "sd_mse": 0.0,
+      "sd_rmse": 0.0
+    },
+    "Ada-P": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.7091021879499353,
+      "mean_rmse": 0.8420820553377106,
+      "sd_mse": 8.980985133216324e-06,
+      "sd_rmse": 5.332592117904779e-06
+    },
+    "DPrivLib": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.7091180053411665,
+      "mean_rmse": 0.842091446798817,
+      "sd_mse": 4.039178870234683e-05,
+      "sd_rmse": 2.3983195138243713e-05
+    },
+    "AdaSSP": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.7092043869184183,
+      "mean_rmse": 0.842142717594749,
+      "sd_mse": 0.00029384488051178076,
+      "sd_rmse": 0.00017442705342722418
+    },
+    "BinAgg": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.7091461198938905,
+      "mean_rmse": 0.842108132160741,
+      "sd_mse": 0.00019772851706345107,
+      "sd_rmse": 0.00011739013177889995
+    },
+    "Chen": {
+      "attempts": 100,
+      "successes": 100,
+      "failures": 0,
+      "mean_mse": 0.7204379318708397,
+      "mean_rmse": 0.8487860315199861,
+      "sd_mse": 0.0007716837027706884,
+      "sd_rmse": 0.00045456982986754403
+    }
+  }
+}

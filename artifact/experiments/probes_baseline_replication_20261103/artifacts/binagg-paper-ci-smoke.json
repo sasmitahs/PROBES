@@ -1,0 +1,130 @@
+{
+  "status": "executed",
+  "configuration": {
+    "paper": "https://arxiv.org/html/2510.16974v3",
+    "target": "Table 1 and Appendix A",
+    "n": 1000,
+    "d": 5,
+    "mu": 1.0,
+    "sigma": 1.0,
+    "repeats": 10,
+    "x_bounds": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "y_bounds": [
+      0,
+      7
+    ],
+    "theta": 0,
+    "budget_ratios": [
+      1,
+      3,
+      3,
+      3
+    ],
+    "preserve_sample_size": false,
+    "assumptions": [
+      "true coefficients drawn once from Uniform[1,2]^5 using seed 42",
+      "fresh covariates and Gaussian response noise for each repetition",
+      "no intercept column; all five coordinates uniform as Section 5.1 states",
+      "data seed 2190300+repeat; private noise seed 3190300+repeat",
+      "sample size not rescaled to exact n, following Algorithm 2; unlike package default"
+    ],
+    "scope": "paper-setting reconstruction using official package; original experiment code/seeds unavailable"
+  },
+  "truth": [
+    1.3745401188473625,
+    1.9507143064099162,
+    1.731993941811405,
+    1.5986584841970366,
+    1.1560186404424364
+  ],
+  "summary": [
+    {
+      "coordinate": 0,
+      "repeats": 10,
+      "invalid": 0,
+      "mean_error": -0.10899611374447915,
+      "empirical_sd": 0.42990983633026075,
+      "mean_estimated_sd": 0.3340063781547495,
+      "coverage_counting_invalid_as_failure": 0.8
+    },
+    {
+      "coordinate": 1,
+      "repeats": 10,
+      "invalid": 0,
+      "mean_error": -0.06326972764768206,
+      "empirical_sd": 0.2746273524244029,
+      "mean_estimated_sd": 0.35656398670746065,
+      "coverage_counting_invalid_as_failure": 1.0
+    },
+    {
+      "coordinate": 2,
+      "repeats": 10,
+      "invalid": 0,
+      "mean_error": 0.18387235074772462,
+      "empirical_sd": 0.3483135241464574,
+      "mean_estimated_sd": 0.3760640730998902,
+      "coverage_counting_invalid_as_failure": 1.0
+    },
+    {
+      "coordinate": 3,
+      "repeats": 10,
+      "invalid": 0,
+      "mean_error": -0.012586584442252313,
+      "empirical_sd": 0.44741438855405014,
+      "mean_estimated_sd": 0.3721003247174055,
+      "coverage_counting_invalid_as_failure": 0.9
+    },
+    {
+      "coordinate": 4,
+      "repeats": 10,
+      "invalid": 0,
+      "mean_error": -0.069163057783004,
+      "empirical_sd": 0.29150141760361403,
+      "mean_estimated_sd": 0.43835831024055505,
+      "coverage_counting_invalid_as_failure": 1.0
+    }
+  ],
+  "paper_reported_empirical_sd": [
+    0.252,
+    0.262,
+    0.271,
+    0.298,
+    0.503
+  ],
+  "paper_reported_theoretical_sd": [
+    0.255,
+    0.268,
+    0.271,
+    0.307,
+    0.521
+  ],
+  "paper_reported_coverage": [
+    0.953,
+    0.95,
+    0.947,
+    0.947,
+    0.957
+  ],
+  "exact_reproduction_claimed": false
+}

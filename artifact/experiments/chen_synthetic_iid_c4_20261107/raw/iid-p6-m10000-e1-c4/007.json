@@ -1,0 +1,42 @@
+{
+  "cell": [
+    6,
+    10000
+  ],
+  "checksum": "7d470e1311b46dbda90876a80da0a315b8bb9e92ef0e1a40a2eb34f55660bf71",
+  "data_sha256": "8dd5251571bb34fc89c329debf06ac948aacb618138914ffd855d212d5b777c9",
+  "info": {
+    "data_seed": 106070739,
+    "n_test": 12000,
+    "n_train": 48000,
+    "selected_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "y_min": 0.0,
+    "y_scale": 1.0
+  },
+  "noise_seed": 643267737192227794,
+  "outcome": {
+    "coefficients": [
+      0.17492261779613008,
+      0.08383278391372327,
+      0.0968433511288493,
+      0.09629968648457385,
+      0.09366741635529888,
+      0.09398796584660932,
+      0.10378456251526609
+    ],
+    "mse": 0.002568712631075683,
+    "prediction_sha256": "f7495b586e8c5bf84d42676a40f6dce0bbb804b99b002f435550a82fba401652",
+    "rmse": 0.050682468675822046,
+    "status": "success"
+  },
+  "protocol": "8ec88e79481b7b1a72737d9e67912cf934b95a023e20f89471a996dea9135d4e",
+  "repeat": 7,
+  "source": "/scratch/shsivaba/chen_sprobes_comparison_c4_c5_20261106/raw/iid-p6-e1/007.json"
+}

@@ -1,0 +1,3 @@
+!datasets/sources/*.zip
+!datasets/sources/*.parquet
+datasets/sources/yearpredictionmsd.zip

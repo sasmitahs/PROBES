@@ -1,0 +1,10 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=11in,paperheight=8.5in,margin=0.4in]{geometry}
+\usepackage{booktabs,graphicx,xcolor}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\begin{document}
+{\large\bfseries Real-world test RMSE}\hfill D1--D5; $p=1,\ldots,6$\par\medskip
+\noindent \includegraphics[width=0.323\textwidth]{table_epsilon_0p5.png}\hfill \includegraphics[width=0.323\textwidth]{table_epsilon_1.png}\hfill \includegraphics[width=0.323\textwidth]{table_epsilon_10.png}
+\par\medskip\raggedright\footnotesize \textbf{Bold} and \underline{underlining} retain the original rankings among the four historical private baselines; OLS is non-private. Chen ($C=4$, red) is exploratory and unranked: mean test RMSE over 100 successful fits. Chen results at $\varepsilon=0.5$ are newly measured with fixed $C=4$. Historical baselines were not refit; source/split and privacy guarantees differ.
+\end{document}

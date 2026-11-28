@@ -1,0 +1,49 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=11in,paperheight=8.5in,margin=0.4in]{geometry}
+\usepackage{booktabs,graphicx,xcolor}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\begin{document}
+{\large\bfseries $\varepsilon=1$}\par\smallskip
+\fontsize{9}{11}\selectfont\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ID & $p$ & OLS & Ada-P & AdaSSP & DPrivLib & BinAgg & \textcolor{red}{Chen} \\
+\midrule
+D1 & 1 & 0.842 & \textbf{0.842} & 0.848 & \textbf{0.842} & 0.844 & \textcolor{red}{0.937} \\
+D1 & 2 & 0.838 & \textbf{0.839} & 0.884 & 366.450 & \underline{0.854} & \textcolor{red}{0.970} \\
+D1 & 3 & 0.833 & \textbf{0.836} & 0.905 & 750.700 & \underline{0.850} & \textcolor{red}{1.009} \\
+D1 & 4 & 0.806 & \textbf{0.809} & 0.915 & 1065.100 & \underline{0.825} & \textcolor{red}{1.031} \\
+D1 & 5 & 0.799 & \textbf{0.819} & 0.941 & 5774.900 & \underline{0.835} & \textcolor{red}{1.052} \\
+D1 & 6 & 0.746 & \textbf{0.776} & 0.968 & 1.43e4 & \underline{0.832} & \textcolor{red}{1.075} \\
+\addlinespace[4pt]
+D2 & 1 & 3.193 & \textbf{4.103} & 11.618 & 12.085 & \underline{9.600} & \textcolor{red}{14.849} \\
+D2 & 2 & 2.914 & \textbf{4.238} & \underline{11.610} & 3.60e4 & 19.819 & \textcolor{red}{15.244} \\
+D2 & 3 & 2.402 & \textbf{6.959} & \underline{12.255} & 1.47e5 & 27.889 & \textcolor{red}{15.619} \\
+D2 & 4 & 0.824 & \textbf{9.534} & \underline{12.196} & 2.95e5 & 46.521 & \textcolor{red}{16.056} \\
+D2 & 5 & 0.806 & \underline{15.273} & \textbf{12.735} & 6.27e5 & 32.477 & \textcolor{red}{15.598} \\
+D2 & 6 & 0.805 & \underline{20.653} & \textbf{12.943} & 1.05e6 & 132.370 & \textcolor{red}{16.111} \\
+\addlinespace[4pt]
+D3 & 1 & 97.553 & \textbf{97.560} & 98.323 & \underline{97.725} & 98.531 & \textcolor{red}{98.802} \\
+D3 & 2 & 95.995 & \textbf{96.011} & 97.811 & \underline{96.365} & 98.928 & \textcolor{red}{98.663} \\
+D3 & 3 & 95.941 & \textbf{96.019} & 98.174 & \underline{97.455} & 98.936 & \textcolor{red}{98.994} \\
+D3 & 4 & 95.936 & \textbf{96.150} & \underline{98.647} & 5.88e4 & 101.263 & \textcolor{red}{99.343} \\
+D3 & 5 & 95.663 & \textbf{96.710} & \underline{99.003} & 4.86e5 & 101.396 & \textcolor{red}{99.472} \\
+D3 & 6 & 95.637 & \textbf{97.837} & \underline{98.867} & 1.05e6 & 102.155 & \textcolor{red}{99.840} \\
+\addlinespace[4pt]
+D4 & 1 & 23.338 & \textbf{23.338} & 23.360 & \underline{23.339} & 23.411 & \textcolor{red}{24.018} \\
+D4 & 2 & 23.311 & \textbf{23.313} & 23.660 & \underline{23.385} & 23.865 & \textcolor{red}{24.168} \\
+D4 & 3 & 22.505 & \textbf{22.559} & \underline{23.747} & 2123.400 & 23.914 & \textcolor{red}{24.362} \\
+D4 & 4 & 21.890 & \textbf{21.964} & \underline{22.958} & 3.43e4 & 22.989 & \textcolor{red}{23.709} \\
+D4 & 5 & 21.746 & \textbf{21.921} & \underline{22.863} & 6.42e4 & 23.029 & \textcolor{red}{23.682} \\
+D4 & 6 & 21.688 & \textbf{21.973} & \underline{22.724} & 1.28e5 & 23.055 & \textcolor{red}{23.641} \\
+\addlinespace[4pt]
+D5 & 1 & 10.507 & \textbf{10.507} & 10.521 & \underline{10.508} & 10.561 & \textcolor{red}{10.685} \\
+D5 & 2 & 10.426 & \textbf{10.426} & 10.526 & \underline{10.431} & 10.604 & \textcolor{red}{10.823} \\
+D5 & 3 & 10.230 & \textbf{10.232} & 10.576 & \underline{10.253} & 10.817 & \textcolor{red}{10.958} \\
+D5 & 4 & 10.231 & \textbf{10.236} & 10.617 & \underline{10.332} & 10.872 & \textcolor{red}{11.109} \\
+D5 & 5 & 10.210 & \textbf{10.245} & \underline{10.699} & 1.74e4 & 10.946 & \textcolor{red}{11.222} \\
+D5 & 6 & 10.206 & \textbf{10.276} & \underline{10.654} & 5.89e4 & 10.950 & \textcolor{red}{11.230} \\
+\bottomrule
+\end{tabular}
+\end{document}
