@@ -1,0 +1,12 @@
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}l>{\centering\arraybackslash}m{0.42\columnwidth}cc@{}}
+\toprule
+Sum & Joint Gaussian & S-PROBES & Full PROBES\\
+\midrule
+$n$ & $\frac{(p+1)(p+4)}{\eps^2}\log(1.25/\delta)$ & $\displaystyle v_S\frac{2^d}{D}$ & $\displaystyle\frac{4(3^p)}{\eps^2}$\\
+$\sum_i x_{ij}$ & $\frac{(p+1)(p+4)}{\eps^2}\log(1.25/\delta)$ & $\displaystyle v_S\frac{2^{k-1}}r$ & $\displaystyle\frac{5(3^{p-1})}{\eps^2}$\\
+$\sum_i y_i$ & $\frac{(p+1)(p+4)}{\eps^2}\log(1.25/\delta)$ & $\displaystyle v_S\frac{2^{k-1}}r$ & $\displaystyle\frac{2(3^p)}{\eps^2}$\\
+$\sum_i x_{ij}^2$ & $\frac{(p+1)(p+4)}{\eps^2}\log(1.25/\delta)$ & $v_S2^{d-1}$ & $\displaystyle\frac{4(3^{p-1})}{\eps^2}$\\
+\makecell[l]{$\sum_i x_{ij}x_{i\ell}$\\$j\ne\ell$} & $\frac{(p+1)(p+4)}{\eps^2}\log(1.25/\delta)$ & $v_S2^{k-2}$ & $\displaystyle\frac{25(3^{p-2})}{4\eps^2}$\\
+$\sum_i x_{ij}y_i$ & $\frac{(p+1)(p+4)}{\eps^2}\log(1.25/\delta)$ & $v_S2^{k-2}$ & $\displaystyle\frac{5(3^{p-1})}{2\eps^2}$\\
+\bottomrule
+\end{tabular*}

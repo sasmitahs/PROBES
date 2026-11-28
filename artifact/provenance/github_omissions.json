@@ -1,7 +1,0 @@
-{
-  "file": "datasets/sources/yearpredictionmsd.zip",
-  "reason": "211 MB original archive exceeds GitHub's 100 MiB per-file limit.",
-  "snapshot": "datasets/D5.npz",
-  "regeneration": "prepare_datasets.py downloads the original only when rebuilding a missing D5 snapshot.",
-  "url": "https://archive.ics.uci.edu/static/public/203/yearpredictionmsd.zip"
-}

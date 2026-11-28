@@ -1,8 +1,0 @@
-\NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{totpages}[2024/01/01 v1.0 Minimal totpages stub]
-\RequirePackage{zref-totpages}
-\RequirePackage{refcount}
-\newcommand{\CurrentTotalPages}{\ztotpages}
-\makeatletter
-\AtEndDocument{\immediate\write\@auxout{\string\newlabel{TotPages}{{\ztotpages}{\ztotpages}{}{page.\ztotpages}{}}}}
-\makeatother

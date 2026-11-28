@@ -1,0 +1,38 @@
+{
+  "D1": {
+    "name": "California",
+    "rows": 20640,
+    "features": 8,
+    "snapshot_sha256": "9b5d8d7be4ce287c1b10205b99d22c6f4cf616dfd149fc9c9f38a310f2af2c9a"
+  },
+  "D2": {
+    "name": "NYC-Taxi",
+    "rows": 1250,
+    "features": 8,
+    "snapshot_sha256": "3c70899aa10fc20bbbf16e787260fa97cda1f86d42bf145cad7af6f76a6387ae"
+  },
+  "D3": {
+    "name": "Appliances",
+    "rows": 19735,
+    "features": 25,
+    "snapshot_sha256": "4da468d6c1c726573615a656756dcd09c58591fdcf51f03856bc3da863cda7d6"
+  },
+  "D4": {
+    "name": "Superconductivity",
+    "rows": 21263,
+    "features": 81,
+    "snapshot_sha256": "ab8c164bf4f5809b5485dbec522a7b479f5e46159286c134352acc60d9d2daf1"
+  },
+  "D5": {
+    "name": "YearMSD",
+    "rows": 62500,
+    "features": 90,
+    "snapshot_sha256": "6a17754b592b40d55aae4b9a89292424cc3ccd0a6e5bc4ac952c93690066cb2b"
+  },
+  "D6": {
+    "name": "Covertype",
+    "rows": 125000,
+    "features": 53,
+    "snapshot_sha256": "5046c3701ea2e3b6c5a675f45afab58635de5858a845251f97c512c525140890"
+  }
+}

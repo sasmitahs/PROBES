@@ -1,7 +1,7 @@
-numpy>=1.24
-pandas>=2.0
-scipy>=1.10
-scikit-learn>=1.3
-matplotlib>=3.7
-diffprivlib>=0.6.4
-binagg @ git+https://github.com/shuronglin/binagg.git
+-c requirements.lock.txt
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.6.1
+pytest==8.4.2
+./vendor/binagg
+./vendor/diffprivlib
